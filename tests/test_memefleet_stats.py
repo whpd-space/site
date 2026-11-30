@@ -225,14 +225,14 @@ class MemeFleetStatsTests(unittest.TestCase):
             rendered = render_memefleet_stats(data_file)
 
         self.assertIn('August 23, 2026', rendered)
-        self.assertIn('Participants', rendered)
-        self.assertNotIn('Participants (max)', rendered)
+        self.assertIn('PvP Participants', rendered)
+        self.assertNotIn('PvP Participants (max)', rendered)
         self.assertIn('Systems Protected', rendered)
         self.assertIn('Arrests', rendered)
         self.assertIn('Total Cases Value', rendered)
         self.assertNotIn('Total arrest value', rendered)
         self.assertIn(
-            'Participants is the maximum headcount on a single arrest during each fleet.',
+            'PvP Participants is the maximum headcount on a single arrest during each fleet.',
             rendered,
         )
 

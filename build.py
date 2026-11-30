@@ -288,7 +288,7 @@ def render_memefleet_stats(data_file=MEMEFLEETS_DATA_FILE):
     if fleets:
         sections.extend([
             '<div class="memefleet-table-wrap"><table class="memefleet-table">',
-            '<thead><tr><th scope="col">Date</th><th class="memefleet-number" scope="col">Participants</th><th class="memefleet-number" scope="col">Systems Protected</th><th class="memefleet-number" scope="col">Arrests</th><th class="memefleet-number" scope="col">Total Cases Value</th></tr></thead>',
+            '<thead><tr><th scope="col">Date</th><th class="memefleet-number" scope="col">PvP Participants</th><th class="memefleet-number" scope="col">Systems Protected</th><th class="memefleet-number" scope="col">Arrests</th><th class="memefleet-number" scope="col">Total Cases Value</th></tr></thead>',
             '<tbody>',
         ])
         for fleet in fleets:
@@ -300,7 +300,7 @@ def render_memefleet_stats(data_file=MEMEFLEETS_DATA_FILE):
                 f'<time datetime="{escape(fleet["date"])}">{escape(date_label)}</time>',
                 f'<small>1–3 PM {escape(fleet["timezone"])}</small>',
                 '</th>',
-                f'<td class="memefleet-number" data-label="Participants">{int(fleet["participants_max"]):,}</td>',
+                f'<td class="memefleet-number" data-label="PvP Participants">{int(fleet["participants_max"]):,}</td>',
                 f'<td class="memefleet-number" data-label="Systems Protected">{int(fleet["systems_protected"]):,}</td>' if 'systems_protected' in fleet else '<td class="memefleet-number" data-label="Systems Protected">N/A</td>',
                 f'<td class="memefleet-number" data-label="Arrests">{int(fleet["arrests"]):,}</td>',
                 f'<td class="memefleet-number" data-label="Total Cases Value">{escape(format_isk(fleet["total_value"]))}</td>',
@@ -308,7 +308,7 @@ def render_memefleet_stats(data_file=MEMEFLEETS_DATA_FILE):
             ])
         sections.extend([
             '</tbody></table></div>',
-            '<p class="memefleet-note">Participants is the maximum headcount on a single arrest during each fleet.</p>',
+            '<p class="memefleet-note">PvP Participants is the maximum headcount on a single arrest during each fleet.</p>',
         ])
     else:
         sections.append('<div class="memefleet-empty">No completed fleet reports have been generated yet.</div>')
