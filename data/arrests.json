@@ -1,9 +1,9 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-02T22:17:02Z",
+  "generated_at": "2026-12-04T01:38:31Z",
   "window": {
-    "start": "2026-11-25T22:17:02Z",
-    "end": "2026-12-02T22:17:02Z",
+    "start": "2026-11-27T01:38:31Z",
+    "end": "2026-12-04T01:38:31Z",
     "seconds": 604800
   },
   "source": {
@@ -14,35 +14,27 @@
     "membership": "zKillboard character stats info"
   },
   "summary": {
-    "arrests": 82,
-    "suspects": 47,
-    "systems_protected": 29,
-    "total_value": 8697426702.66
+    "arrests": 76,
+    "suspects": 44,
+    "systems_protected": 28,
+    "total_value": 7298215044.49
   },
   "rankings": [
     {
-      "character_id": 2120817710,
-      "name": "Muh Mabebu",
-      "arrests": 36,
-      "final_blows": 24,
-      "case_value": 6547952881.82,
+      "character_id": 204180361,
+      "name": "Raythor Venthian",
+      "arrests": 35,
+      "final_blows": 23,
+      "case_value": 4280741859.63,
       "placement": 1
     },
     {
-      "character_id": 204180361,
-      "name": "Raythor Venthian",
-      "arrests": 34,
-      "final_blows": 22,
-      "case_value": 4269842341.17,
+      "character_id": 2120817710,
+      "name": "Muh Mabebu",
+      "arrests": 29,
+      "final_blows": 20,
+      "case_value": 5137841705.19,
       "placement": 2
-    },
-    {
-      "character_id": 1922855106,
-      "name": "10of15",
-      "arrests": 20,
-      "final_blows": 2,
-      "case_value": 5262804253.23,
-      "placement": 3
     },
     {
       "character_id": 96847792,
@@ -50,14 +42,22 @@
       "arrests": 19,
       "final_blows": 13,
       "case_value": 3689140265.01,
+      "placement": 3
+    },
+    {
+      "character_id": 1922855106,
+      "name": "10of15",
+      "arrests": 16,
+      "final_blows": 2,
+      "case_value": 3903233776.45,
       "placement": 4
     },
     {
       "character_id": 2120163218,
       "name": "BLiTzD86",
-      "arrests": 15,
-      "final_blows": 4,
-      "case_value": 4981295257.49,
+      "arrests": 11,
+      "final_blows": 1,
+      "case_value": 3621724780.71,
       "placement": 5
     },
     {
@@ -127,6 +127,24 @@
   ],
   "dirtbags": [
     {
+      "character_id": 2119230215,
+      "name": "Atke Solo",
+      "corporation_id": 98722218,
+      "corporation_name": "Gallente Mining and Industries",
+      "arrests": 4,
+      "total_value": 55985908.74,
+      "most_expensive_loss": {
+        "killmail_id": 140290378,
+        "time": "2026-12-01T22:45:06Z",
+        "total_value": 33453400.4,
+        "ship_type_id": 89240,
+        "ship_name": "Pioneer",
+        "system_id": 31001347,
+        "system_name": "J103237"
+      },
+      "placement": 1
+    },
+    {
       "character_id": 2116819667,
       "name": "qben666 Rollard",
       "corporation_id": 1000111,
@@ -141,24 +159,6 @@
         "ship_name": "Helios",
         "system_id": 31001167,
         "system_name": "J101612"
-      },
-      "placement": 1
-    },
-    {
-      "character_id": 96567236,
-      "name": "Macanu Tillant",
-      "corporation_id": 98562131,
-      "corporation_name": "Kinship Corporation",
-      "arrests": 3,
-      "total_value": 683157847.97,
-      "most_expensive_loss": {
-        "killmail_id": 140170514,
-        "time": "2026-11-26T03:48:46Z",
-        "total_value": 679526511.3,
-        "ship_type_id": 645,
-        "ship_name": "Dominix",
-        "system_id": 31000421,
-        "system_name": "J152433"
       },
       "placement": 2
     },
@@ -199,24 +199,6 @@
       "placement": 4
     },
     {
-      "character_id": 2124605615,
-      "name": "Dannerius",
-      "corporation_id": 98562131,
-      "corporation_name": "Kinship Corporation",
-      "arrests": 2,
-      "total_value": 676422628.81,
-      "most_expensive_loss": {
-        "killmail_id": 140170510,
-        "time": "2026-11-26T03:48:11Z",
-        "total_value": 676412628.81,
-        "ship_type_id": 645,
-        "ship_name": "Dominix",
-        "system_id": 31000421,
-        "system_name": "J152433"
-      },
-      "placement": 5
-    },
-    {
       "character_id": 2124734323,
       "name": "Nalermir",
       "corporation_id": 98844287,
@@ -232,25 +214,7 @@
         "system_id": 31000462,
         "system_name": "J141332"
       },
-      "placement": 6
-    },
-    {
-      "character_id": 2115993582,
-      "name": "Alexandr Titovich",
-      "corporation_id": 98793012,
-      "corporation_name": "Frendley Worker",
-      "arrests": 2,
-      "total_value": 311860852.7,
-      "most_expensive_loss": {
-        "killmail_id": 140172515,
-        "time": "2026-11-26T07:08:55Z",
-        "total_value": 164398529.76,
-        "ship_type_id": 33468,
-        "ship_name": "Astero",
-        "system_id": 31000204,
-        "system_name": "J131551"
-      },
-      "placement": 7
+      "placement": 5
     },
     {
       "character_id": 2119375637,
@@ -268,7 +232,7 @@
         "system_id": 31000790,
         "system_name": "J134405"
       },
-      "placement": 8
+      "placement": 6
     },
     {
       "character_id": 2113844966,
@@ -286,7 +250,7 @@
         "system_id": 31001347,
         "system_name": "J103237"
       },
-      "placement": 9
+      "placement": 7
     },
     {
       "character_id": 1823113778,
@@ -303,6 +267,42 @@
         "ship_name": "Stabber Fleet Issue",
         "system_id": 31001006,
         "system_name": "J104459"
+      },
+      "placement": 8
+    },
+    {
+      "character_id": 1025965236,
+      "name": "TraPDen",
+      "corporation_id": 366498483,
+      "corporation_name": "Unquestionable Prosperity",
+      "arrests": 2,
+      "total_value": 149221917.52,
+      "most_expensive_loss": {
+        "killmail_id": 140255326,
+        "time": "2026-11-30T02:07:58Z",
+        "total_value": 149211917.52,
+        "ship_type_id": 42244,
+        "ship_name": "Porpoise",
+        "system_id": 31000190,
+        "system_name": "J112250"
+      },
+      "placement": 9
+    },
+    {
+      "character_id": 2121584864,
+      "name": "Elepheyn",
+      "corporation_id": 98712041,
+      "corporation_name": "Intergalactic Super Friends.",
+      "arrests": 2,
+      "total_value": 131233977.49,
+      "most_expensive_loss": {
+        "killmail_id": 140256780,
+        "time": "2026-11-30T03:55:19Z",
+        "total_value": 79635867.58,
+        "ship_type_id": 670,
+        "ship_name": "Capsule",
+        "system_id": 31000415,
+        "system_name": "J145931"
       },
       "placement": 10
     }
@@ -354,21 +354,6 @@
       "placement": 3
     },
     {
-      "system_id": 31000421,
-      "system_name": "J152433",
-      "arrests": 5,
-      "total_value": 1359580476.78,
-      "top_killmail": {
-        "killmail_id": 140170514,
-        "time": "2026-11-26T03:48:46Z",
-        "total_value": 679526511.3,
-        "victim_name": "Macanu Tillant",
-        "ship_type_id": 645,
-        "ship_name": "Dominix"
-      },
-      "placement": 4
-    },
-    {
       "system_id": 31000190,
       "system_name": "J112250",
       "arrests": 5,
@@ -381,10 +366,129 @@
         "ship_type_id": 22548,
         "ship_name": "Mackinaw"
       },
+      "placement": 4
+    },
+    {
+      "system_id": 31001191,
+      "system_name": "J152741",
+      "arrests": 4,
+      "total_value": 81962298.8,
+      "top_killmail": {
+        "killmail_id": 140254062,
+        "time": "2026-11-29T23:51:17Z",
+        "total_value": 75589603.57,
+        "victim_name": "Castorien Legastore",
+        "ship_type_id": 605,
+        "ship_name": "Heron"
+      },
       "placement": 5
     }
   ],
   "arrests": [
+    {
+      "killmail_id": 140311335,
+      "time": "2026-12-03T03:34:15Z",
+      "system_id": 31001100,
+      "system_name": "J131802",
+      "total_value": 259338013.34,
+      "points": 11,
+      "victim": {
+        "character_id": 1794356942,
+        "name": "Colonel Sieg",
+        "corporation_id": 98396994,
+        "corporation_name": "N3RDx",
+        "ship_type_id": 33468,
+        "ship_name": "Astero"
+      },
+      "officers": [
+        {
+          "character_id": 2120817710,
+          "name": "Muh Mabebu",
+          "final_blow": true,
+          "damage_done": 2516,
+          "ship_type_id": 44993,
+          "ship_name": "Pacifier"
+        }
+      ]
+    },
+    {
+      "killmail_id": 140310687,
+      "time": "2026-12-03T02:44:02Z",
+      "system_id": 31000173,
+      "system_name": "J101020",
+      "total_value": 10000.0,
+      "points": 1,
+      "victim": {
+        "character_id": 2119230215,
+        "name": "Atke Solo",
+        "corporation_id": 98722218,
+        "corporation_name": "Gallente Mining and Industries",
+        "ship_type_id": 670,
+        "ship_name": "Capsule"
+      },
+      "officers": [
+        {
+          "character_id": 2120817710,
+          "name": "Muh Mabebu",
+          "final_blow": true,
+          "damage_done": 436,
+          "ship_type_id": 44993,
+          "ship_name": "Pacifier"
+        }
+      ]
+    },
+    {
+      "killmail_id": 140310675,
+      "time": "2026-12-03T02:43:21Z",
+      "system_id": 31000173,
+      "system_name": "J101020",
+      "total_value": 22512508.34,
+      "points": 42,
+      "victim": {
+        "character_id": 2119230215,
+        "name": "Atke Solo",
+        "corporation_id": 98722218,
+        "corporation_name": "Gallente Mining and Industries",
+        "ship_type_id": 626,
+        "ship_name": "Vexor"
+      },
+      "officers": [
+        {
+          "character_id": 2120817710,
+          "name": "Muh Mabebu",
+          "final_blow": true,
+          "damage_done": 3980,
+          "ship_type_id": 44993,
+          "ship_name": "Pacifier"
+        }
+      ]
+    },
+    {
+      "killmail_id": 140308882,
+      "time": "2026-12-03T00:11:05Z",
+      "system_id": 31000170,
+      "system_name": "J150407",
+      "total_value": 10899518.46,
+      "points": 1,
+      "victim": {
+        "character_id": 96572648,
+        "name": "Neukon Siberian",
+        "corporation_id": 1000115,
+        "corporation_name": "University of Caille",
+        "ship_type_id": 89240,
+        "ship_name": "Pioneer"
+      },
+      "officers": [
+        {
+          "character_id": 204180361,
+          "name": "Raythor Venthian",
+          "final_blow": true,
+          "damage_done": 5762,
+          "ship_type_id": 85087,
+          "ship_name": "Tholos"
+        }
+      ]
+    },
     {
       "killmail_id": 140302621,
       "time": "2026-12-02T17:27:01Z",
@@ -2934,330 +3038,6 @@
           "damage_done": 4550,
           "ship_type_id": 85087,
           "ship_name": "Tholos"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140186823,
-      "time": "2026-11-27T01:06:20Z",
-      "system_id": 31000474,
-      "system_name": "J100447",
-      "total_value": 1226513.16,
-      "points": 1,
-      "victim": {
-        "character_id": 2124796990,
-        "name": "Jebrothicus",
-        "corporation_id": 1000165,
-        "corporation_name": "Hedion University",
-        "ship_type_id": 670,
-        "ship_name": "Capsule"
-      },
-      "officers": [
-        {
-          "character_id": 2120817710,
-          "name": "Muh Mabebu",
-          "final_blow": true,
-          "damage_done": 428,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140186817,
-      "time": "2026-11-27T01:06:11Z",
-      "system_id": 31000474,
-      "system_name": "J100447",
-      "total_value": 15547370.6,
-      "points": 1,
-      "victim": {
-        "character_id": 2124796990,
-        "name": "Jebrothicus",
-        "corporation_id": 1000165,
-        "corporation_name": "Hedion University",
-        "ship_type_id": 89240,
-        "ship_name": "Pioneer"
-      },
-      "officers": [
-        {
-          "character_id": 2120817710,
-          "name": "Muh Mabebu",
-          "final_blow": true,
-          "damage_done": 3957,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140172516,
-      "time": "2026-11-26T07:09:05Z",
-      "system_id": 31000204,
-      "system_name": "J131551",
-      "total_value": 147462322.94,
-      "points": 1,
-      "victim": {
-        "character_id": 2115993582,
-        "name": "Alexandr Titovich",
-        "corporation_id": 98793012,
-        "corporation_name": "Frendley Worker",
-        "ship_type_id": 670,
-        "ship_name": "Capsule"
-      },
-      "officers": [
-        {
-          "character_id": 2120817710,
-          "name": "Muh Mabebu",
-          "final_blow": true,
-          "damage_done": 458,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140172515,
-      "time": "2026-11-26T07:08:55Z",
-      "system_id": 31000204,
-      "system_name": "J131551",
-      "total_value": 164398529.76,
-      "points": 6,
-      "victim": {
-        "character_id": 2115993582,
-        "name": "Alexandr Titovich",
-        "corporation_id": 98793012,
-        "corporation_name": "Frendley Worker",
-        "ship_type_id": 33468,
-        "ship_name": "Astero"
-      },
-      "officers": [
-        {
-          "character_id": 2120817710,
-          "name": "Muh Mabebu",
-          "final_blow": true,
-          "damage_done": 1898,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140170532,
-      "time": "2026-11-26T03:50:09Z",
-      "system_id": 31000421,
-      "system_name": "J152433",
-      "total_value": 10000.0,
-      "points": 1,
-      "victim": {
-        "character_id": 2124605615,
-        "name": "Dannerius",
-        "corporation_id": 98562131,
-        "corporation_name": "Kinship Corporation",
-        "ship_type_id": 670,
-        "ship_name": "Capsule"
-      },
-      "officers": [
-        {
-          "character_id": 2120817710,
-          "name": "Muh Mabebu",
-          "final_blow": true,
-          "damage_done": 461,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        },
-        {
-          "character_id": 1922855106,
-          "name": "10of15",
-          "final_blow": false,
-          "damage_done": 0,
-          "ship_type_id": 29986,
-          "ship_name": "Legion"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140170531,
-      "time": "2026-11-26T03:50:09Z",
-      "system_id": 31000421,
-      "system_name": "J152433",
-      "total_value": 10000.0,
-      "points": 1,
-      "victim": {
-        "character_id": 96567236,
-        "name": "Macanu Tillant",
-        "corporation_id": 98562131,
-        "corporation_name": "Kinship Corporation",
-        "ship_type_id": 670,
-        "ship_name": "Capsule"
-      },
-      "officers": [
-        {
-          "character_id": 2120163218,
-          "name": "BLiTzD86",
-          "final_blow": true,
-          "damage_done": 390,
-          "ship_type_id": 85086,
-          "ship_name": "Cenotaph"
-        },
-        {
-          "character_id": 2120817710,
-          "name": "Muh Mabebu",
-          "final_blow": false,
-          "damage_done": 71,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140170517,
-      "time": "2026-11-26T03:49:01Z",
-      "system_id": 31000421,
-      "system_name": "J152433",
-      "total_value": 3621336.67,
-      "points": 1,
-      "victim": {
-        "character_id": 96567236,
-        "name": "Macanu Tillant",
-        "corporation_id": 98562131,
-        "corporation_name": "Kinship Corporation",
-        "ship_type_id": 32880,
-        "ship_name": "Venture"
-      },
-      "officers": [
-        {
-          "character_id": 2120817710,
-          "name": "Muh Mabebu",
-          "final_blow": true,
-          "damage_done": 467,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        },
-        {
-          "character_id": 1922855106,
-          "name": "10of15",
-          "final_blow": false,
-          "damage_done": 0,
-          "ship_type_id": 29986,
-          "ship_name": "Legion"
-        },
-        {
-          "character_id": 2120163218,
-          "name": "BLiTzD86",
-          "final_blow": false,
-          "damage_done": 285,
-          "ship_type_id": 85086,
-          "ship_name": "Cenotaph"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140170514,
-      "time": "2026-11-26T03:48:46Z",
-      "system_id": 31000421,
-      "system_name": "J152433",
-      "total_value": 679526511.3,
-      "points": 22,
-      "victim": {
-        "character_id": 96567236,
-        "name": "Macanu Tillant",
-        "corporation_id": 98562131,
-        "corporation_name": "Kinship Corporation",
-        "ship_type_id": 645,
-        "ship_name": "Dominix"
-      },
-      "officers": [
-        {
-          "character_id": 2120163218,
-          "name": "BLiTzD86",
-          "final_blow": true,
-          "damage_done": 25212,
-          "ship_type_id": 85086,
-          "ship_name": "Cenotaph"
-        },
-        {
-          "character_id": 1922855106,
-          "name": "10of15",
-          "final_blow": false,
-          "damage_done": 1879,
-          "ship_type_id": 29986,
-          "ship_name": "Legion"
-        },
-        {
-          "character_id": 2120817710,
-          "name": "Muh Mabebu",
-          "final_blow": false,
-          "damage_done": 0,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140170510,
-      "time": "2026-11-26T03:48:11Z",
-      "system_id": 31000421,
-      "system_name": "J152433",
-      "total_value": 676412628.81,
-      "points": 22,
-      "victim": {
-        "character_id": 2124605615,
-        "name": "Dannerius",
-        "corporation_id": 98562131,
-        "corporation_name": "Kinship Corporation",
-        "ship_type_id": 645,
-        "ship_name": "Dominix"
-      },
-      "officers": [
-        {
-          "character_id": 2120163218,
-          "name": "BLiTzD86",
-          "final_blow": true,
-          "damage_done": 23010,
-          "ship_type_id": 85086,
-          "ship_name": "Cenotaph"
-        },
-        {
-          "character_id": 1922855106,
-          "name": "10of15",
-          "final_blow": false,
-          "damage_done": 0,
-          "ship_type_id": 29986,
-          "ship_name": "Legion"
-        },
-        {
-          "character_id": 2120817710,
-          "name": "Muh Mabebu",
-          "final_blow": false,
-          "damage_done": 0,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140169653,
-      "time": "2026-11-26T02:37:01Z",
-      "system_id": 31000284,
-      "system_name": "J153311",
-      "total_value": 3756485.07,
-      "points": 7,
-      "victim": {
-        "character_id": 2124506548,
-        "name": "Kormplec",
-        "corporation_id": 98837697,
-        "corporation_name": "Templar killers",
-        "ship_type_id": 649,
-        "ship_name": "Tayra"
-      },
-      "officers": [
-        {
-          "character_id": 2120817710,
-          "name": "Muh Mabebu",
-          "final_blow": true,
-          "damage_done": 1959,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
         }
       ]
     }
