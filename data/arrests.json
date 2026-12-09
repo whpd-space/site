@@ -1,9 +1,9 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-08T11:31:40Z",
+  "generated_at": "2026-12-09T12:13:41Z",
   "window": {
-    "start": "2026-12-01T11:31:40Z",
-    "end": "2026-12-08T11:31:40Z",
+    "start": "2026-12-02T12:13:41Z",
+    "end": "2026-12-09T12:13:41Z",
     "seconds": 604800
   },
   "source": {
@@ -14,26 +14,26 @@
     "membership": "zKillboard character stats info"
   },
   "summary": {
-    "arrests": 82,
-    "suspects": 41,
-    "systems_protected": 31,
-    "total_value": 6525382008.85
+    "arrests": 77,
+    "suspects": 40,
+    "systems_protected": 33,
+    "total_value": 5790112269.2
   },
   "rankings": [
     {
       "character_id": 2120817710,
       "name": "Muh Mabebu",
-      "arrests": 42,
-      "final_blows": 33,
-      "case_value": 2826895126.08,
+      "arrests": 46,
+      "final_blows": 37,
+      "case_value": 2998449478.17,
       "placement": 1
     },
     {
       "character_id": 204180361,
       "name": "Raythor Venthian",
-      "arrests": 24,
-      "final_blows": 16,
-      "case_value": 1356157347.9,
+      "arrests": 15,
+      "final_blows": 8,
+      "case_value": 1051217905.52,
       "placement": 2
     },
     {
@@ -47,18 +47,10 @@
     {
       "character_id": 2120163218,
       "name": "BLiTzD86",
-      "arrests": 8,
+      "arrests": 9,
       "final_blows": 2,
-      "case_value": 590140448.67,
+      "case_value": 590150448.67,
       "placement": 4
-    },
-    {
-      "character_id": 96847792,
-      "name": "Vinnegar Douche",
-      "arrests": 6,
-      "final_blows": 5,
-      "case_value": 1082525913.84,
-      "placement": 5
     },
     {
       "character_id": 1922855106,
@@ -66,7 +58,7 @@
       "arrests": 5,
       "final_blows": 2,
       "case_value": 513674196.0,
-      "placement": 6
+      "placement": 5
     },
     {
       "character_id": 90817965,
@@ -74,6 +66,14 @@
       "arrests": 4,
       "final_blows": 4,
       "case_value": 10966233.65,
+      "placement": 6
+    },
+    {
+      "character_id": 96847792,
+      "name": "Vinnegar Douche",
+      "arrests": 4,
+      "final_blows": 3,
+      "case_value": 467021042.67,
       "placement": 7
     },
     {
@@ -101,12 +101,20 @@
       "placement": 10
     },
     {
+      "character_id": 2112653898,
+      "name": "BranderBuddy Lemmont",
+      "arrests": 2,
+      "final_blows": 2,
+      "case_value": 13620221.81,
+      "placement": 11
+    },
+    {
       "character_id": 2121450307,
       "name": "Jesus Jim",
       "arrests": 2,
       "final_blows": 0,
       "case_value": 395499882.95,
-      "placement": 11
+      "placement": 12
     },
     {
       "character_id": 2118986142,
@@ -114,7 +122,7 @@
       "arrests": 2,
       "final_blows": 0,
       "case_value": 395499882.95,
-      "placement": 12
+      "placement": 13
     },
     {
       "character_id": 2119212767,
@@ -122,7 +130,7 @@
       "arrests": 2,
       "final_blows": 0,
       "case_value": 118164313.05,
-      "placement": 13
+      "placement": 14
     },
     {
       "character_id": 2123598334,
@@ -130,46 +138,10 @@
       "arrests": 1,
       "final_blows": 0,
       "case_value": 373207815.57,
-      "placement": 14
+      "placement": 15
     }
   ],
   "dirtbags": [
-    {
-      "character_id": 2119230215,
-      "name": "Atke Solo",
-      "corporation_id": 98722218,
-      "corporation_name": "Gallente Mining and Industries",
-      "arrests": 6,
-      "total_value": 69695854.63,
-      "most_expensive_loss": {
-        "killmail_id": 140290378,
-        "time": "2026-12-01T22:45:06Z",
-        "total_value": 33453400.4,
-        "ship_type_id": 89240,
-        "ship_name": "Pioneer",
-        "system_id": 31001347,
-        "system_name": "J103237"
-      },
-      "placement": 1
-    },
-    {
-      "character_id": 2113844966,
-      "name": "Maximum Boner",
-      "corporation_id": 1000168,
-      "corporation_name": "Federal Navy Academy",
-      "arrests": 4,
-      "total_value": 461332916.78,
-      "most_expensive_loss": {
-        "killmail_id": 140415110,
-        "time": "2026-12-08T04:16:55Z",
-        "total_value": 182686944.71,
-        "ship_type_id": 17843,
-        "ship_name": "Vexor Navy Issue",
-        "system_id": 31001182,
-        "system_name": "J144751"
-      },
-      "placement": 2
-    },
     {
       "character_id": 94451641,
       "name": "zldez lolopop",
@@ -186,7 +158,25 @@
         "system_id": 31001087,
         "system_name": "J155124"
       },
-      "placement": 3
+      "placement": 1
+    },
+    {
+      "character_id": 2119230215,
+      "name": "Atke Solo",
+      "corporation_id": 98722218,
+      "corporation_name": "Gallente Mining and Industries",
+      "arrests": 4,
+      "total_value": 36232454.23,
+      "most_expensive_loss": {
+        "killmail_id": 140310675,
+        "time": "2026-12-03T02:43:21Z",
+        "total_value": 22512508.34,
+        "ship_type_id": 626,
+        "ship_name": "Vexor",
+        "system_id": 31000173,
+        "system_name": "J101020"
+      },
+      "placement": 2
     },
     {
       "character_id": 2121866720,
@@ -204,25 +194,7 @@
         "system_id": 31002291,
         "system_name": "J104704"
       },
-      "placement": 4
-    },
-    {
-      "character_id": 2124734323,
-      "name": "Nalermir",
-      "corporation_id": 98844287,
-      "corporation_name": "Stellar Gas Technologies",
-      "arrests": 2,
-      "total_value": 615504871.17,
-      "most_expensive_loss": {
-        "killmail_id": 140290823,
-        "time": "2026-12-01T23:29:08Z",
-        "total_value": 348929724.65,
-        "ship_type_id": 670,
-        "ship_name": "Capsule",
-        "system_id": 31000462,
-        "system_name": "J141332"
-      },
-      "placement": 5
+      "placement": 3
     },
     {
       "character_id": 2118073131,
@@ -240,7 +212,7 @@
         "system_id": 31000820,
         "system_name": "J115234"
       },
-      "placement": 6
+      "placement": 4
     },
     {
       "character_id": 213585494,
@@ -258,7 +230,7 @@
         "system_id": 31000240,
         "system_name": "J130045"
       },
-      "placement": 7
+      "placement": 5
     },
     {
       "character_id": 2124839205,
@@ -276,7 +248,7 @@
         "system_id": 31000771,
         "system_name": "J215151"
       },
-      "placement": 8
+      "placement": 6
     },
     {
       "character_id": 2114978056,
@@ -294,7 +266,25 @@
         "system_id": 31000763,
         "system_name": "J114008"
       },
-      "placement": 9
+      "placement": 7
+    },
+    {
+      "character_id": 2113844966,
+      "name": "Maximum Boner",
+      "corporation_id": 1000168,
+      "corporation_name": "Federal Navy Academy",
+      "arrests": 2,
+      "total_value": 250555723.19,
+      "most_expensive_loss": {
+        "killmail_id": 140415110,
+        "time": "2026-12-08T04:16:55Z",
+        "total_value": 182686944.71,
+        "ship_type_id": 17843,
+        "ship_name": "Vexor Navy Issue",
+        "system_id": 31001182,
+        "system_name": "J144751"
+      },
+      "placement": 8
     },
     {
       "character_id": 2115290660,
@@ -311,6 +301,24 @@
         "ship_name": "Scorpion",
         "system_id": 31000763,
         "system_name": "J114008"
+      },
+      "placement": 9
+    },
+    {
+      "character_id": 2120761359,
+      "name": "blolo killer",
+      "corporation_id": 98782672,
+      "corporation_name": "The rebellious rebel",
+      "arrests": 2,
+      "total_value": 189116704.03,
+      "most_expensive_loss": {
+        "killmail_id": 140394036,
+        "time": "2026-12-06T23:15:22Z",
+        "total_value": 189106704.03,
+        "ship_type_id": 33468,
+        "ship_name": "Astero",
+        "system_id": 31000218,
+        "system_name": "J161524"
       },
       "placement": 10
     }
@@ -332,21 +340,6 @@
       "placement": 1
     },
     {
-      "system_id": 31001347,
-      "system_name": "J103237",
-      "arrests": 9,
-      "total_value": 304939442.38,
-      "top_killmail": {
-        "killmail_id": 140291620,
-        "time": "2026-12-02T00:58:03Z",
-        "total_value": 139963696.82,
-        "victim_name": "Maximum Boner",
-        "ship_type_id": 17843,
-        "ship_name": "Vexor Navy Issue"
-      },
-      "placement": 2
-    },
-    {
       "system_id": 31000240,
       "system_name": "J130045",
       "arrests": 5,
@@ -359,7 +352,7 @@
         "ship_type_id": 17722,
         "ship_name": "Vigilant"
       },
-      "placement": 3
+      "placement": 2
     },
     {
       "system_id": 31000820,
@@ -374,7 +367,7 @@
         "ship_type_id": 670,
         "ship_name": "Capsule"
       },
-      "placement": 4
+      "placement": 3
     },
     {
       "system_id": 31001182,
@@ -389,10 +382,189 @@
         "ship_type_id": 17843,
         "ship_name": "Vexor Navy Issue"
       },
+      "placement": 4
+    },
+    {
+      "system_id": 31001161,
+      "system_name": "J114358",
+      "arrests": 4,
+      "total_value": 118184313.05,
+      "top_killmail": {
+        "killmail_id": 140373822,
+        "time": "2026-12-06T02:54:49Z",
+        "total_value": 59252048.44,
+        "victim_name": "Mattias Baptiste",
+        "ship_type_id": 17478,
+        "ship_name": "Retriever"
+      },
       "placement": 5
     }
   ],
   "arrests": [
+    {
+      "killmail_id": 140434576,
+      "time": "2026-12-09T04:44:39Z",
+      "system_id": 31000784,
+      "system_name": "J144004",
+      "total_value": 10000.0,
+      "points": 1,
+      "victim": {
+        "character_id": 2124880749,
+        "name": "Kenji Korhonen",
+        "corporation_id": 1000045,
+        "corporation_name": "Science and Trade Institute",
+        "ship_type_id": 670,
+        "ship_name": "Capsule"
+      },
+      "officers": [
+        {
+          "character_id": 2120817710,
+          "name": "Muh Mabebu",
+          "final_blow": true,
+          "damage_done": 416,
+          "ship_type_id": 44993,
+          "ship_name": "Pacifier"
+        }
+      ]
+    },
+    {
+      "killmail_id": 140434557,
+      "time": "2026-12-09T04:43:28Z",
+      "system_id": 31000784,
+      "system_name": "J144004",
+      "total_value": 1400901.77,
+      "points": 1,
+      "victim": {
+        "character_id": 2124880749,
+        "name": "Kenji Korhonen",
+        "corporation_id": 1000045,
+        "corporation_name": "Science and Trade Institute",
+        "ship_type_id": 605,
+        "ship_name": "Heron"
+      },
+      "officers": [
+        {
+          "character_id": 2120817710,
+          "name": "Muh Mabebu",
+          "final_blow": true,
+          "damage_done": 915,
+          "ship_type_id": 44993,
+          "ship_name": "Pacifier"
+        }
+      ]
+    },
+    {
+      "killmail_id": 140434170,
+      "time": "2026-12-09T04:13:17Z",
+      "system_id": 31001334,
+      "system_name": "J100338",
+      "total_value": 10000.0,
+      "points": 1,
+      "victim": {
+        "character_id": 2120361806,
+        "name": "Wraith's Shadow",
+        "corporation_id": 98850263,
+        "corporation_name": "Void Fullerites",
+        "ship_type_id": 670,
+        "ship_name": "Capsule"
+      },
+      "officers": [
+        {
+          "character_id": 2112653898,
+          "name": "BranderBuddy Lemmont",
+          "final_blow": true,
+          "damage_done": 459,
+          "ship_type_id": 44993,
+          "ship_name": "Pacifier"
+        },
+        {
+          "character_id": 2120163218,
+          "name": "BLiTzD86",
+          "final_blow": false,
+          "damage_done": 0,
+          "ship_type_id": 95741,
+          "ship_name": "Akoman"
+        }
+      ]
+    },
+    {
+      "killmail_id": 140434024,
+      "time": "2026-12-09T04:02:35Z",
+      "system_id": 31001334,
+      "system_name": "J100338",
+      "total_value": 13610221.81,
+      "points": 1,
+      "victim": {
+        "character_id": 2120361806,
+        "name": "Wraith's Shadow",
+        "corporation_id": 98850263,
+        "corporation_name": "Void Fullerites",
+        "ship_type_id": 32880,
+        "ship_name": "Venture"
+      },
+      "officers": [
+        {
+          "character_id": 2112653898,
+          "name": "BranderBuddy Lemmont",
+          "final_blow": true,
+          "damage_done": 1742,
+          "ship_type_id": 44993,
+          "ship_name": "Pacifier"
+        }
+      ]
+    },
+    {
+      "killmail_id": 140431145,
+      "time": "2026-12-09T00:18:12Z",
+      "system_id": 31000502,
+      "system_name": "J105203",
+      "total_value": 60579443.9,
+      "points": 1,
+      "victim": {
+        "character_id": 2124806761,
+        "name": "Zirro Shuga",
+        "corporation_id": 1000171,
+        "corporation_name": "Republic University",
+        "ship_type_id": 670,
+        "ship_name": "Capsule"
+      },
+      "officers": [
+        {
+          "character_id": 2120817710,
+          "name": "Muh Mabebu",
+          "final_blow": true,
+          "damage_done": 435,
+          "ship_type_id": 44993,
+          "ship_name": "Pacifier"
+        }
+      ]
+    },
+    {
+      "killmail_id": 140431144,
+      "time": "2026-12-09T00:18:03Z",
+      "system_id": 31000502,
+      "system_name": "J105203",
+      "total_value": 109564006.42,
+      "points": 1,
+      "victim": {
+        "character_id": 2124806761,
+        "name": "Zirro Shuga",
+        "corporation_id": 1000171,
+        "corporation_name": "Republic University",
+        "ship_type_id": 11192,
+        "ship_name": "Buzzard"
+      },
+      "officers": [
+        {
+          "character_id": 2120817710,
+          "name": "Muh Mabebu",
+          "final_blow": true,
+          "damage_done": 1396,
+          "ship_type_id": 44993,
+          "ship_name": "Pacifier"
+        }
+      ]
+    },
     {
       "killmail_id": 140415136,
       "time": "2026-12-08T04:18:59Z",
@@ -2548,292 +2720,6 @@
           "damage_done": 6090,
           "ship_type_id": 44993,
           "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140292388,
-      "time": "2026-12-02T01:57:30Z",
-      "system_id": 31001347,
-      "system_name": "J103237",
-      "total_value": 56125451.42,
-      "points": 25,
-      "victim": {
-        "character_id": 102826509,
-        "name": "Samuel Tatum",
-        "corporation_id": 98835349,
-        "corporation_name": "Golden Kings Corporation",
-        "ship_type_id": 17480,
-        "ship_name": "Procurer"
-      },
-      "officers": [
-        {
-          "character_id": 204180361,
-          "name": "Raythor Venthian",
-          "final_blow": true,
-          "damage_done": 21764,
-          "ship_type_id": 85087,
-          "ship_name": "Tholos"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140291643,
-      "time": "2026-12-02T01:00:14Z",
-      "system_id": 31001347,
-      "system_name": "J103237",
-      "total_value": 70813496.77,
-      "points": 1,
-      "victim": {
-        "character_id": 2113844966,
-        "name": "Maximum Boner",
-        "corporation_id": 1000168,
-        "corporation_name": "Federal Navy Academy",
-        "ship_type_id": 33475,
-        "ship_name": "Mobile Tractor Unit"
-      },
-      "officers": [
-        {
-          "character_id": 204180361,
-          "name": "Raythor Venthian",
-          "final_blow": true,
-          "damage_done": 23043,
-          "ship_type_id": 85087,
-          "ship_name": "Tholos"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140291620,
-      "time": "2026-12-02T00:58:03Z",
-      "system_id": 31001347,
-      "system_name": "J103237",
-      "total_value": 139963696.82,
-      "points": 28,
-      "victim": {
-        "character_id": 2113844966,
-        "name": "Maximum Boner",
-        "corporation_id": 1000168,
-        "corporation_name": "Federal Navy Academy",
-        "ship_type_id": 17843,
-        "ship_name": "Vexor Navy Issue"
-      },
-      "officers": [
-        {
-          "character_id": 204180361,
-          "name": "Raythor Venthian",
-          "final_blow": false,
-          "damage_done": 10265,
-          "ship_type_id": 85087,
-          "ship_name": "Tholos"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140291271,
-      "time": "2026-12-02T00:19:45Z",
-      "system_id": 31001347,
-      "system_name": "J103237",
-      "total_value": 62134.23,
-      "points": 1,
-      "victim": {
-        "character_id": 2124831246,
-        "name": "Aruemos Belleforte",
-        "corporation_id": 98742307,
-        "corporation_name": "Quantshure",
-        "ship_type_id": 670,
-        "ship_name": "Capsule"
-      },
-      "officers": [
-        {
-          "character_id": 204180361,
-          "name": "Raythor Venthian",
-          "final_blow": true,
-          "damage_done": 442,
-          "ship_type_id": 85087,
-          "ship_name": "Tholos"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140291266,
-      "time": "2026-12-02T00:19:34Z",
-      "system_id": 31001347,
-      "system_name": "J103237",
-      "total_value": 1082302.1,
-      "points": 6,
-      "victim": {
-        "character_id": 2124831246,
-        "name": "Aruemos Belleforte",
-        "corporation_id": 98742307,
-        "corporation_name": "Quantshure",
-        "ship_type_id": 605,
-        "ship_name": "Heron"
-      },
-      "officers": [
-        {
-          "character_id": 204180361,
-          "name": "Raythor Venthian",
-          "final_blow": true,
-          "damage_done": 932,
-          "ship_type_id": 85087,
-          "ship_name": "Tholos"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140290823,
-      "time": "2026-12-01T23:29:08Z",
-      "system_id": 31000462,
-      "system_name": "J141332",
-      "total_value": 348929724.65,
-      "points": 1,
-      "victim": {
-        "character_id": 2124734323,
-        "name": "Nalermir",
-        "corporation_id": 98844287,
-        "corporation_name": "Stellar Gas Technologies",
-        "ship_type_id": 670,
-        "ship_name": "Capsule"
-      },
-      "officers": [
-        {
-          "character_id": 96847792,
-          "name": "Vinnegar Douche",
-          "final_blow": true,
-          "damage_done": 496,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140290822,
-      "time": "2026-12-01T23:29:02Z",
-      "system_id": 31000462,
-      "system_name": "J141332",
-      "total_value": 266575146.52,
-      "points": 6,
-      "victim": {
-        "character_id": 2124734323,
-        "name": "Nalermir",
-        "corporation_id": 98844287,
-        "corporation_name": "Stellar Gas Technologies",
-        "ship_type_id": 33697,
-        "ship_name": "Prospect"
-      },
-      "officers": [
-        {
-          "character_id": 96847792,
-          "name": "Vinnegar Douche",
-          "final_blow": true,
-          "damage_done": 2903,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140290770,
-      "time": "2026-12-01T23:21:46Z",
-      "system_id": 31001347,
-      "system_name": "J103237",
-      "total_value": 21089.87,
-      "points": 1,
-      "victim": {
-        "character_id": 2124863405,
-        "name": "Zhagga",
-        "corporation_id": 1000169,
-        "corporation_name": "Center for Advanced Studies",
-        "ship_type_id": 670,
-        "ship_name": "Capsule"
-      },
-      "officers": [
-        {
-          "character_id": 204180361,
-          "name": "Raythor Venthian",
-          "final_blow": true,
-          "damage_done": 421,
-          "ship_type_id": 85087,
-          "ship_name": "Tholos"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140290768,
-      "time": "2026-12-01T23:21:35Z",
-      "system_id": 31001347,
-      "system_name": "J103237",
-      "total_value": 3407870.77,
-      "points": 1,
-      "victim": {
-        "character_id": 2124863405,
-        "name": "Zhagga",
-        "corporation_id": 1000169,
-        "corporation_name": "Center for Advanced Studies",
-        "ship_type_id": 32880,
-        "ship_name": "Venture"
-      },
-      "officers": [
-        {
-          "character_id": 204180361,
-          "name": "Raythor Venthian",
-          "final_blow": true,
-          "damage_done": 2431,
-          "ship_type_id": 85087,
-          "ship_name": "Tholos"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140290395,
-      "time": "2026-12-01T22:46:09Z",
-      "system_id": 31001347,
-      "system_name": "J103237",
-      "total_value": 10000.0,
-      "points": 1,
-      "victim": {
-        "character_id": 2119230215,
-        "name": "Atke Solo",
-        "corporation_id": 98722218,
-        "corporation_name": "Gallente Mining and Industries",
-        "ship_type_id": 670,
-        "ship_name": "Capsule"
-      },
-      "officers": [
-        {
-          "character_id": 204180361,
-          "name": "Raythor Venthian",
-          "final_blow": true,
-          "damage_done": 436,
-          "ship_type_id": 85087,
-          "ship_name": "Tholos"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140290378,
-      "time": "2026-12-01T22:45:06Z",
-      "system_id": 31001347,
-      "system_name": "J103237",
-      "total_value": 33453400.4,
-      "points": 1,
-      "victim": {
-        "character_id": 2119230215,
-        "name": "Atke Solo",
-        "corporation_id": 98722218,
-        "corporation_name": "Gallente Mining and Industries",
-        "ship_type_id": 89240,
-        "ship_name": "Pioneer"
-      },
-      "officers": [
-        {
-          "character_id": 204180361,
-          "name": "Raythor Venthian",
-          "final_blow": true,
-          "damage_done": 3393,
-          "ship_type_id": 85087,
-          "ship_name": "Tholos"
         }
       ]
     }
