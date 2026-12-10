@@ -1,9 +1,9 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-09T12:13:41Z",
+  "generated_at": "2026-12-10T14:57:50Z",
   "window": {
-    "start": "2026-12-02T12:13:41Z",
-    "end": "2026-12-09T12:13:41Z",
+    "start": "2026-12-03T14:57:50Z",
+    "end": "2026-12-10T14:57:50Z",
     "seconds": 604800
   },
   "source": {
@@ -14,34 +14,34 @@
     "membership": "zKillboard character stats info"
   },
   "summary": {
-    "arrests": 77,
-    "suspects": 40,
-    "systems_protected": 33,
-    "total_value": 5790112269.2
+    "arrests": 75,
+    "suspects": 39,
+    "systems_protected": 30,
+    "total_value": 5771903468.55
   },
   "rankings": [
     {
       "character_id": 2120817710,
       "name": "Muh Mabebu",
-      "arrests": 46,
-      "final_blows": 37,
-      "case_value": 2998449478.17,
+      "arrests": 44,
+      "final_blows": 34,
+      "case_value": 2719200338.16,
       "placement": 1
-    },
-    {
-      "character_id": 204180361,
-      "name": "Raythor Venthian",
-      "arrests": 15,
-      "final_blows": 8,
-      "case_value": 1051217905.52,
-      "placement": 2
     },
     {
       "character_id": 1633218082,
       "name": "Squizz Caphinator",
+      "arrests": 18,
+      "final_blows": 18,
+      "case_value": 2592619217.58,
+      "placement": 2
+    },
+    {
+      "character_id": 204180361,
+      "name": "Raythor Venthian",
       "arrests": 14,
-      "final_blows": 14,
-      "case_value": 2226866132.66,
+      "final_blows": 7,
+      "case_value": 1040318387.06,
       "placement": 3
     },
     {
@@ -55,9 +55,9 @@
     {
       "character_id": 1922855106,
       "name": "10of15",
-      "arrests": 5,
-      "final_blows": 2,
-      "case_value": 513674196.0,
+      "arrests": 6,
+      "final_blows": 3,
+      "case_value": 516285577.67,
       "placement": 5
     },
     {
@@ -69,20 +69,12 @@
       "placement": 6
     },
     {
-      "character_id": 96847792,
-      "name": "Vinnegar Douche",
-      "arrests": 4,
-      "final_blows": 3,
-      "case_value": 467021042.67,
-      "placement": 7
-    },
-    {
       "character_id": 987753095,
       "name": "drako markam",
       "arrests": 4,
       "final_blows": 1,
       "case_value": 395519882.95,
-      "placement": 8
+      "placement": 7
     },
     {
       "character_id": 2121531380,
@@ -90,7 +82,7 @@
       "arrests": 4,
       "final_blows": 1,
       "case_value": 395519882.95,
-      "placement": 9
+      "placement": 8
     },
     {
       "character_id": 2116627622,
@@ -98,7 +90,7 @@
       "arrests": 3,
       "final_blows": 0,
       "case_value": 118174313.05,
-      "placement": 10
+      "placement": 9
     },
     {
       "character_id": 2112653898,
@@ -106,7 +98,7 @@
       "arrests": 2,
       "final_blows": 2,
       "case_value": 13620221.81,
-      "placement": 11
+      "placement": 10
     },
     {
       "character_id": 2121450307,
@@ -114,7 +106,7 @@
       "arrests": 2,
       "final_blows": 0,
       "case_value": 395499882.95,
-      "placement": 12
+      "placement": 11
     },
     {
       "character_id": 2118986142,
@@ -122,7 +114,7 @@
       "arrests": 2,
       "final_blows": 0,
       "case_value": 395499882.95,
-      "placement": 13
+      "placement": 12
     },
     {
       "character_id": 2119212767,
@@ -130,11 +122,19 @@
       "arrests": 2,
       "final_blows": 0,
       "case_value": 118164313.05,
-      "placement": 14
+      "placement": 13
     },
     {
       "character_id": 2123598334,
       "name": "GoodTwin",
+      "arrests": 1,
+      "final_blows": 0,
+      "case_value": 373207815.57,
+      "placement": 14
+    },
+    {
+      "character_id": 96847792,
+      "name": "Vinnegar Douche",
       "arrests": 1,
       "final_blows": 0,
       "case_value": 373207815.57,
@@ -161,24 +161,6 @@
       "placement": 1
     },
     {
-      "character_id": 2119230215,
-      "name": "Atke Solo",
-      "corporation_id": 98722218,
-      "corporation_name": "Gallente Mining and Industries",
-      "arrests": 4,
-      "total_value": 36232454.23,
-      "most_expensive_loss": {
-        "killmail_id": 140310675,
-        "time": "2026-12-03T02:43:21Z",
-        "total_value": 22512508.34,
-        "ship_type_id": 626,
-        "ship_name": "Vexor",
-        "system_id": 31000173,
-        "system_name": "J101020"
-      },
-      "placement": 2
-    },
-    {
       "character_id": 2121866720,
       "name": "SathraL",
       "corporation_id": 98840883,
@@ -194,7 +176,7 @@
         "system_id": 31002291,
         "system_name": "J104704"
       },
-      "placement": 3
+      "placement": 2
     },
     {
       "character_id": 2118073131,
@@ -212,7 +194,7 @@
         "system_id": 31000820,
         "system_name": "J115234"
       },
-      "placement": 4
+      "placement": 3
     },
     {
       "character_id": 213585494,
@@ -229,6 +211,24 @@
         "ship_name": "Vigilant",
         "system_id": 31000240,
         "system_name": "J130045"
+      },
+      "placement": 4
+    },
+    {
+      "character_id": 2120795900,
+      "name": "EscapedSheep",
+      "corporation_id": 98850367,
+      "corporation_name": "Balkan Deth Kru",
+      "arrests": 2,
+      "total_value": 364444371.82,
+      "most_expensive_loss": {
+        "killmail_id": 140439585,
+        "time": "2026-12-09T12:50:56Z",
+        "total_value": 297008161.36,
+        "ship_type_id": 670,
+        "ship_name": "Capsule",
+        "system_id": 31000791,
+        "system_name": "J213111"
       },
       "placement": 5
     },
@@ -370,6 +370,21 @@
       "placement": 3
     },
     {
+      "system_id": 31000791,
+      "system_name": "J213111",
+      "arrests": 4,
+      "total_value": 365753084.92,
+      "top_killmail": {
+        "killmail_id": 140439585,
+        "time": "2026-12-09T12:50:56Z",
+        "total_value": 297008161.36,
+        "victim_name": "EscapedSheep",
+        "ship_type_id": 670,
+        "ship_name": "Capsule"
+      },
+      "placement": 4
+    },
+    {
       "system_id": 31001182,
       "system_name": "J144751",
       "arrests": 4,
@@ -382,25 +397,148 @@
         "ship_type_id": 17843,
         "ship_name": "Vexor Navy Issue"
       },
-      "placement": 4
-    },
-    {
-      "system_id": 31001161,
-      "system_name": "J114358",
-      "arrests": 4,
-      "total_value": 118184313.05,
-      "top_killmail": {
-        "killmail_id": 140373822,
-        "time": "2026-12-06T02:54:49Z",
-        "total_value": 59252048.44,
-        "victim_name": "Mattias Baptiste",
-        "ship_type_id": 17478,
-        "ship_name": "Retriever"
-      },
       "placement": 5
     }
   ],
   "arrests": [
+    {
+      "killmail_id": 140452643,
+      "time": "2026-12-10T04:14:08Z",
+      "system_id": 31000129,
+      "system_name": "J171653",
+      "total_value": 2611381.67,
+      "points": 3,
+      "victim": {
+        "character_id": 94479629,
+        "name": "Anti-Code-Old-ORDER-1",
+        "corporation_id": 98280506,
+        "corporation_name": "STEV corp",
+        "ship_type_id": 655,
+        "ship_name": "Epithal"
+      },
+      "officers": [
+        {
+          "character_id": 1922855106,
+          "name": "10of15",
+          "final_blow": true,
+          "damage_done": 1112,
+          "ship_type_id": 29984,
+          "ship_name": "Tengu"
+        },
+        {
+          "character_id": 2120817710,
+          "name": "Muh Mabebu",
+          "final_blow": false,
+          "damage_done": 1448,
+          "ship_type_id": 44993,
+          "ship_name": "Pacifier"
+        }
+      ]
+    },
+    {
+      "killmail_id": 140443762,
+      "time": "2026-12-09T17:20:10Z",
+      "system_id": 31000791,
+      "system_name": "J213111",
+      "total_value": 10000.0,
+      "points": 1,
+      "victim": {
+        "character_id": 2124887900,
+        "name": "adsER2012",
+        "corporation_id": 1000045,
+        "corporation_name": "Science and Trade Institute",
+        "ship_type_id": 670,
+        "ship_name": "Capsule"
+      },
+      "officers": [
+        {
+          "character_id": 1633218082,
+          "name": "Squizz Caphinator",
+          "final_blow": true,
+          "damage_done": 413,
+          "ship_type_id": 85087,
+          "ship_name": "Tholos"
+        }
+      ]
+    },
+    {
+      "killmail_id": 140443749,
+      "time": "2026-12-09T17:18:53Z",
+      "system_id": 31000791,
+      "system_name": "J213111",
+      "total_value": 1298713.1,
+      "points": 3,
+      "victim": {
+        "character_id": 2124887900,
+        "name": "adsER2012",
+        "corporation_id": 1000045,
+        "corporation_name": "Science and Trade Institute",
+        "ship_type_id": 605,
+        "ship_name": "Heron"
+      },
+      "officers": [
+        {
+          "character_id": 1633218082,
+          "name": "Squizz Caphinator",
+          "final_blow": true,
+          "damage_done": 860,
+          "ship_type_id": 85087,
+          "ship_name": "Tholos"
+        }
+      ]
+    },
+    {
+      "killmail_id": 140439585,
+      "time": "2026-12-09T12:50:56Z",
+      "system_id": 31000791,
+      "system_name": "J213111",
+      "total_value": 297008161.36,
+      "points": 1,
+      "victim": {
+        "character_id": 2120795900,
+        "name": "EscapedSheep",
+        "corporation_id": 98850367,
+        "corporation_name": "Balkan Deth Kru",
+        "ship_type_id": 670,
+        "ship_name": "Capsule"
+      },
+      "officers": [
+        {
+          "character_id": 1633218082,
+          "name": "Squizz Caphinator",
+          "final_blow": true,
+          "damage_done": 461,
+          "ship_type_id": 85087,
+          "ship_name": "Tholos"
+        }
+      ]
+    },
+    {
+      "killmail_id": 140439572,
+      "time": "2026-12-09T12:50:46Z",
+      "system_id": 31000791,
+      "system_name": "J213111",
+      "total_value": 67436210.46,
+      "points": 6,
+      "victim": {
+        "character_id": 2120795900,
+        "name": "EscapedSheep",
+        "corporation_id": 98850367,
+        "corporation_name": "Balkan Deth Kru",
+        "ship_type_id": 11192,
+        "ship_name": "Buzzard"
+      },
+      "officers": [
+        {
+          "character_id": 1633218082,
+          "name": "Squizz Caphinator",
+          "final_blow": true,
+          "damage_done": 1461,
+          "ship_type_id": 85087,
+          "ship_name": "Tholos"
+        }
+      ]
+    },
     {
       "killmail_id": 140434576,
       "time": "2026-12-09T04:44:39Z",
@@ -2536,188 +2674,6 @@
           "name": "Muh Mabebu",
           "final_blow": true,
           "damage_done": 2124,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140311335,
-      "time": "2026-12-03T03:34:15Z",
-      "system_id": 31001100,
-      "system_name": "J131802",
-      "total_value": 259338013.34,
-      "points": 11,
-      "victim": {
-        "character_id": 1794356942,
-        "name": "Colonel Sieg",
-        "corporation_id": 98396994,
-        "corporation_name": "N3RDx",
-        "ship_type_id": 33468,
-        "ship_name": "Astero"
-      },
-      "officers": [
-        {
-          "character_id": 2120817710,
-          "name": "Muh Mabebu",
-          "final_blow": true,
-          "damage_done": 2516,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140310687,
-      "time": "2026-12-03T02:44:02Z",
-      "system_id": 31000173,
-      "system_name": "J101020",
-      "total_value": 10000.0,
-      "points": 1,
-      "victim": {
-        "character_id": 2119230215,
-        "name": "Atke Solo",
-        "corporation_id": 98722218,
-        "corporation_name": "Gallente Mining and Industries",
-        "ship_type_id": 670,
-        "ship_name": "Capsule"
-      },
-      "officers": [
-        {
-          "character_id": 2120817710,
-          "name": "Muh Mabebu",
-          "final_blow": true,
-          "damage_done": 436,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140310675,
-      "time": "2026-12-03T02:43:21Z",
-      "system_id": 31000173,
-      "system_name": "J101020",
-      "total_value": 22512508.34,
-      "points": 42,
-      "victim": {
-        "character_id": 2119230215,
-        "name": "Atke Solo",
-        "corporation_id": 98722218,
-        "corporation_name": "Gallente Mining and Industries",
-        "ship_type_id": 626,
-        "ship_name": "Vexor"
-      },
-      "officers": [
-        {
-          "character_id": 2120817710,
-          "name": "Muh Mabebu",
-          "final_blow": true,
-          "damage_done": 3980,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140308882,
-      "time": "2026-12-03T00:11:05Z",
-      "system_id": 31000170,
-      "system_name": "J150407",
-      "total_value": 10899518.46,
-      "points": 1,
-      "victim": {
-        "character_id": 96572648,
-        "name": "Neukon Siberian",
-        "corporation_id": 1000115,
-        "corporation_name": "University of Caille",
-        "ship_type_id": 89240,
-        "ship_name": "Pioneer"
-      },
-      "officers": [
-        {
-          "character_id": 204180361,
-          "name": "Raythor Venthian",
-          "final_blow": true,
-          "damage_done": 5762,
-          "ship_type_id": 85087,
-          "ship_name": "Tholos"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140302621,
-      "time": "2026-12-02T17:27:01Z",
-      "system_id": 31000175,
-      "system_name": "J165901",
-      "total_value": 449023.67,
-      "points": 1,
-      "victim": {
-        "character_id": 2113055877,
-        "name": "Den Whitemann",
-        "corporation_id": 1000171,
-        "corporation_name": "Republic University",
-        "ship_type_id": 670,
-        "ship_name": "Capsule"
-      },
-      "officers": [
-        {
-          "character_id": 96847792,
-          "name": "Vinnegar Douche",
-          "final_blow": true,
-          "damage_done": 458,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140302617,
-      "time": "2026-12-02T17:26:55Z",
-      "system_id": 31000175,
-      "system_name": "J165901",
-      "total_value": 80163411.95,
-      "points": 1,
-      "victim": {
-        "character_id": 2113055877,
-        "name": "Den Whitemann",
-        "corporation_id": 1000171,
-        "corporation_name": "Republic University",
-        "ship_type_id": 605,
-        "ship_name": "Heron"
-      },
-      "officers": [
-        {
-          "character_id": 96847792,
-          "name": "Vinnegar Douche",
-          "final_blow": true,
-          "damage_done": 964,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140301083,
-      "time": "2026-12-02T15:16:19Z",
-      "system_id": 31000462,
-      "system_name": "J141332",
-      "total_value": 13200791.48,
-      "points": 16,
-      "victim": {
-        "character_id": 2115085840,
-        "name": "Pierre de Bricassart",
-        "corporation_id": 98638587,
-        "corporation_name": "Aeterna's Flame",
-        "ship_type_id": 655,
-        "ship_name": "Epithal"
-      },
-      "officers": [
-        {
-          "character_id": 96847792,
-          "name": "Vinnegar Douche",
-          "final_blow": true,
-          "damage_done": 6090,
           "ship_type_id": 44993,
           "ship_name": "Pacifier"
         }
