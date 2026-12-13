@@ -57,3 +57,8 @@ jobs:
           publish_dir: ./publish
           publish_branch: gh-pages
           keep_files: true
+
+      - name: Post latest MemeFleet results to Discord
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: python3 scripts/post_memefleet_discord.py
