@@ -1,9 +1,9 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-14T15:07:45Z",
+  "generated_at": "2026-12-15T19:56:42Z",
   "window": {
-    "start": "2026-12-07T15:07:45Z",
-    "end": "2026-12-14T15:07:45Z",
+    "start": "2026-12-08T19:56:42Z",
+    "end": "2026-12-15T19:56:42Z",
     "seconds": 604800
   },
   "source": {
@@ -14,35 +14,27 @@
     "membership": "zKillboard character stats info"
   },
   "summary": {
-    "arrests": 76,
+    "arrests": 75,
     "suspects": 41,
-    "systems_protected": 31,
-    "total_value": 5842233986.02
+    "systems_protected": 32,
+    "total_value": 5737440300.0
   },
   "rankings": [
     {
       "character_id": 2120817710,
       "name": "Muh Mabebu",
-      "arrests": 28,
-      "final_blows": 22,
-      "case_value": 2275025640.32,
+      "arrests": 27,
+      "final_blows": 24,
+      "case_value": 2165625661.62,
       "placement": 1
     },
     {
       "character_id": 204180361,
       "name": "Raythor Venthian",
       "arrests": 23,
-      "final_blows": 16,
-      "case_value": 3647352233.75,
+      "final_blows": 18,
+      "case_value": 3331084717.69,
       "placement": 2
-    },
-    {
-      "character_id": 90817965,
-      "name": "James Henry Rooster",
-      "arrests": 16,
-      "final_blows": 10,
-      "case_value": 324042188.36,
-      "placement": 3
     },
     {
       "character_id": 1633218082,
@@ -50,6 +42,14 @@
       "arrests": 13,
       "final_blows": 11,
       "case_value": 480862263.48,
+      "placement": 3
+    },
+    {
+      "character_id": 90817965,
+      "name": "James Henry Rooster",
+      "arrests": 12,
+      "final_blows": 6,
+      "case_value": 313075954.71,
       "placement": 4
     },
     {
@@ -77,20 +77,12 @@
       "placement": 7
     },
     {
-      "character_id": 2120163218,
-      "name": "BLiTzD86",
-      "arrests": 4,
-      "final_blows": 2,
-      "case_value": 830727493.5,
-      "placement": 8
-    },
-    {
       "character_id": 96847792,
       "name": "Vinnegar Douche",
       "arrests": 4,
       "final_blows": 2,
       "case_value": 197991604.29,
-      "placement": 9
+      "placement": 8
     },
     {
       "character_id": 1922855106,
@@ -98,6 +90,14 @@
       "arrests": 3,
       "final_blows": 1,
       "case_value": 124049408.81,
+      "placement": 9
+    },
+    {
+      "character_id": 2120163218,
+      "name": "BLiTzD86",
+      "arrests": 2,
+      "final_blows": 1,
+      "case_value": 580171770.31,
       "placement": 10
     },
     {
@@ -217,20 +217,20 @@
       "placement": 5
     },
     {
-      "character_id": 2113844966,
-      "name": "Maximum Boner",
-      "corporation_id": 1000168,
-      "corporation_name": "Federal Navy Academy",
+      "character_id": 743452303,
+      "name": "Leynora",
+      "corporation_id": 1314421659,
+      "corporation_name": "Constrictor Corp",
       "arrests": 2,
-      "total_value": 250555723.19,
+      "total_value": 189231713.71,
       "most_expensive_loss": {
-        "killmail_id": 140415110,
-        "time": "2026-12-08T04:16:55Z",
-        "total_value": 182686944.71,
-        "ship_type_id": 17843,
-        "ship_name": "Vexor Navy Issue",
-        "system_id": 31001182,
-        "system_name": "J144751"
+        "killmail_id": 140551417,
+        "time": "2026-12-15T02:24:22Z",
+        "total_value": 137933889.04,
+        "ship_type_id": 11182,
+        "ship_name": "Cheetah",
+        "system_id": 31000470,
+        "system_name": "J105803"
       },
       "placement": 6
     },
@@ -271,24 +271,6 @@
       "placement": 8
     },
     {
-      "character_id": 2124076736,
-      "name": "Onamon Askiras",
-      "corporation_id": 98758017,
-      "corporation_name": "Cryonic Origin",
-      "arrests": 2,
-      "total_value": 81284319.2,
-      "most_expensive_loss": {
-        "killmail_id": 140414910,
-        "time": "2026-12-08T03:55:23Z",
-        "total_value": 81274319.2,
-        "ship_type_id": 11192,
-        "ship_name": "Buzzard",
-        "system_id": 31001182,
-        "system_name": "J144751"
-      },
-      "placement": 9
-    },
-    {
       "character_id": 2124834515,
       "name": "Gregarius the Great",
       "corporation_id": 1000044,
@@ -303,6 +285,24 @@
         "ship_name": "Merlin",
         "system_id": 31000432,
         "system_name": "J103408"
+      },
+      "placement": 9
+    },
+    {
+      "character_id": 2121172919,
+      "name": "Elbert Chase",
+      "corporation_id": 98742575,
+      "corporation_name": "Elbert Chase Corporation",
+      "arrests": 2,
+      "total_value": 55951996.98,
+      "most_expensive_loss": {
+        "killmail_id": 140526663,
+        "time": "2026-12-13T18:23:22Z",
+        "total_value": 55941996.98,
+        "ship_type_id": 32880,
+        "ship_name": "Venture",
+        "system_id": 31000487,
+        "system_name": "J172556"
       },
       "placement": 10
     }
@@ -369,22 +369,256 @@
       "placement": 4
     },
     {
-      "system_id": 31001182,
-      "system_name": "J144751",
+      "system_id": 31000470,
+      "system_name": "J105803",
       "arrests": 4,
-      "total_value": 331840042.39,
+      "total_value": 195926844.78,
       "top_killmail": {
-        "killmail_id": 140415110,
-        "time": "2026-12-08T04:16:55Z",
-        "total_value": 182686944.71,
-        "victim_name": "Maximum Boner",
-        "ship_type_id": 17843,
-        "ship_name": "Vexor Navy Issue"
+        "killmail_id": 140551417,
+        "time": "2026-12-15T02:24:22Z",
+        "total_value": 137933889.04,
+        "victim_name": "Leynora",
+        "ship_type_id": 11182,
+        "ship_name": "Cheetah"
       },
       "placement": 5
     }
   ],
   "arrests": [
+    {
+      "killmail_id": 140552120,
+      "time": "2026-12-15T03:21:23Z",
+      "system_id": 31000836,
+      "system_name": "J133049",
+      "total_value": 45978.78,
+      "points": 1,
+      "victim": {
+        "character_id": 2124904230,
+        "name": "Fmrgm Endy",
+        "corporation_id": 1000044,
+        "corporation_name": "School of Applied Knowledge",
+        "ship_type_id": 670,
+        "ship_name": "Capsule"
+      },
+      "officers": [
+        {
+          "character_id": 204180361,
+          "name": "Raythor Venthian",
+          "final_blow": true,
+          "damage_done": 413,
+          "ship_type_id": 85087,
+          "ship_name": "Tholos"
+        }
+      ]
+    },
+    {
+      "killmail_id": 140552118,
+      "time": "2026-12-15T03:21:10Z",
+      "system_id": 31000836,
+      "system_name": "J133049",
+      "total_value": 8893086.63,
+      "points": 1,
+      "victim": {
+        "character_id": 2124904230,
+        "name": "Fmrgm Endy",
+        "corporation_id": 1000044,
+        "corporation_name": "School of Applied Knowledge",
+        "ship_type_id": 605,
+        "ship_name": "Heron"
+      },
+      "officers": [
+        {
+          "character_id": 204180361,
+          "name": "Raythor Venthian",
+          "final_blow": true,
+          "damage_done": 862,
+          "ship_type_id": 85087,
+          "ship_name": "Tholos"
+        }
+      ]
+    },
+    {
+      "killmail_id": 140551419,
+      "time": "2026-12-15T02:24:30Z",
+      "system_id": 31000470,
+      "system_name": "J105803",
+      "total_value": 51297824.67,
+      "points": 1,
+      "victim": {
+        "character_id": 743452303,
+        "name": "Leynora",
+        "corporation_id": 1314421659,
+        "corporation_name": "Constrictor Corp",
+        "ship_type_id": 670,
+        "ship_name": "Capsule"
+      },
+      "officers": [
+        {
+          "character_id": 2120817710,
+          "name": "Muh Mabebu",
+          "final_blow": true,
+          "damage_done": 461,
+          "ship_type_id": 44993,
+          "ship_name": "Pacifier"
+        }
+      ]
+    },
+    {
+      "killmail_id": 140551417,
+      "time": "2026-12-15T02:24:22Z",
+      "system_id": 31000470,
+      "system_name": "J105803",
+      "total_value": 137933889.04,
+      "points": 1,
+      "victim": {
+        "character_id": 743452303,
+        "name": "Leynora",
+        "corporation_id": 1314421659,
+        "corporation_name": "Constrictor Corp",
+        "ship_type_id": 11182,
+        "ship_name": "Cheetah"
+      },
+      "officers": [
+        {
+          "character_id": 2120817710,
+          "name": "Muh Mabebu",
+          "final_blow": true,
+          "damage_done": 1175,
+          "ship_type_id": 44993,
+          "ship_name": "Pacifier"
+        }
+      ]
+    },
+    {
+      "killmail_id": 140551354,
+      "time": "2026-12-15T02:18:41Z",
+      "system_id": 31000689,
+      "system_name": "J143455",
+      "total_value": 29119869.82,
+      "points": 6,
+      "victim": {
+        "character_id": 95456309,
+        "name": "Dante Zerkengurmak",
+        "corporation_id": 98847098,
+        "corporation_name": "Eviction-Rangers",
+        "ship_type_id": 11192,
+        "ship_name": "Buzzard"
+      },
+      "officers": [
+        {
+          "character_id": 2120817710,
+          "name": "Muh Mabebu",
+          "final_blow": true,
+          "damage_done": 1463,
+          "ship_type_id": 44993,
+          "ship_name": "Pacifier"
+        }
+      ]
+    },
+    {
+      "killmail_id": 140550515,
+      "time": "2026-12-15T01:05:43Z",
+      "system_id": 31000470,
+      "system_name": "J105803",
+      "total_value": 10000.0,
+      "points": 1,
+      "victim": {
+        "character_id": 2124886505,
+        "name": "tanI4",
+        "corporation_id": 98805265,
+        "corporation_name": "EL COSO",
+        "ship_type_id": 670,
+        "ship_name": "Capsule"
+      },
+      "officers": [
+        {
+          "character_id": 2120817710,
+          "name": "Muh Mabebu",
+          "final_blow": true,
+          "damage_done": 424,
+          "ship_type_id": 44993,
+          "ship_name": "Pacifier"
+        }
+      ]
+    },
+    {
+      "killmail_id": 140550504,
+      "time": "2026-12-15T01:04:33Z",
+      "system_id": 31000470,
+      "system_name": "J105803",
+      "total_value": 6685131.07,
+      "points": 3,
+      "victim": {
+        "character_id": 2124886505,
+        "name": "tanI4",
+        "corporation_id": 98805265,
+        "corporation_name": "EL COSO",
+        "ship_type_id": 32880,
+        "ship_name": "Venture"
+      },
+      "officers": [
+        {
+          "character_id": 2120817710,
+          "name": "Muh Mabebu",
+          "final_blow": true,
+          "damage_done": 584,
+          "ship_type_id": 44993,
+          "ship_name": "Pacifier"
+        }
+      ]
+    },
+    {
+      "killmail_id": 140550000,
+      "time": "2026-12-15T00:21:53Z",
+      "system_id": 31001121,
+      "system_name": "J110924",
+      "total_value": 318745.54,
+      "points": 1,
+      "victim": {
+        "character_id": 2124895476,
+        "name": "Pois Okiwa Anninen",
+        "corporation_id": 98850735,
+        "corporation_name": "Sciacca Heavy Industries",
+        "ship_type_id": 670,
+        "ship_name": "Capsule"
+      },
+      "officers": [
+        {
+          "character_id": 204180361,
+          "name": "Raythor Venthian",
+          "final_blow": true,
+          "damage_done": 413,
+          "ship_type_id": 85087,
+          "ship_name": "Tholos"
+        }
+      ]
+    },
+    {
+      "killmail_id": 140549998,
+      "time": "2026-12-15T00:21:41Z",
+      "system_id": 31001121,
+      "system_name": "J110924",
+      "total_value": 6314715.38,
+      "points": 1,
+      "victim": {
+        "character_id": 2124895476,
+        "name": "Pois Okiwa Anninen",
+        "corporation_id": 98850735,
+        "corporation_name": "Sciacca Heavy Industries",
+        "ship_type_id": 32880,
+        "ship_name": "Venture"
+      },
+      "officers": [
+        {
+          "character_id": 204180361,
+          "name": "Raythor Venthian",
+          "final_blow": true,
+          "damage_done": 2073,
+          "ship_type_id": 85087,
+          "ship_name": "Tholos"
+        }
+      ]
+    },
     {
       "killmail_id": 140534919,
       "time": "2026-12-14T02:56:51Z",
@@ -2354,314 +2588,6 @@
           "damage_done": 1396,
           "ship_type_id": 44993,
           "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140415136,
-      "time": "2026-12-08T04:18:59Z",
-      "system_id": 31001182,
-      "system_name": "J144751",
-      "total_value": 67868778.48,
-      "points": 1,
-      "victim": {
-        "character_id": 2113844966,
-        "name": "Maximum Boner",
-        "corporation_id": 1000168,
-        "corporation_name": "Federal Navy Academy",
-        "ship_type_id": 33475,
-        "ship_name": "Mobile Tractor Unit"
-      },
-      "officers": [
-        {
-          "character_id": 2120163218,
-          "name": "BLiTzD86",
-          "final_blow": true,
-          "damage_done": 26412,
-          "ship_type_id": 29990,
-          "ship_name": "Loki"
-        },
-        {
-          "character_id": 2120817710,
-          "name": "Muh Mabebu",
-          "final_blow": false,
-          "damage_done": 0,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        },
-        {
-          "character_id": 204180361,
-          "name": "Raythor Venthian",
-          "final_blow": false,
-          "damage_done": 19730,
-          "ship_type_id": 29990,
-          "ship_name": "Loki"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140415110,
-      "time": "2026-12-08T04:16:55Z",
-      "system_id": 31001182,
-      "system_name": "J144751",
-      "total_value": 182686944.71,
-      "points": 12,
-      "victim": {
-        "character_id": 2113844966,
-        "name": "Maximum Boner",
-        "corporation_id": 1000168,
-        "corporation_name": "Federal Navy Academy",
-        "ship_type_id": 17843,
-        "ship_name": "Vexor Navy Issue"
-      },
-      "officers": [
-        {
-          "character_id": 204180361,
-          "name": "Raythor Venthian",
-          "final_blow": true,
-          "damage_done": 6859,
-          "ship_type_id": 29990,
-          "ship_name": "Loki"
-        },
-        {
-          "character_id": 2120163218,
-          "name": "BLiTzD86",
-          "final_blow": false,
-          "damage_done": 6277,
-          "ship_type_id": 29990,
-          "ship_name": "Loki"
-        },
-        {
-          "character_id": 2120817710,
-          "name": "Muh Mabebu",
-          "final_blow": false,
-          "damage_done": 0,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140414919,
-      "time": "2026-12-08T03:56:39Z",
-      "system_id": 31001182,
-      "system_name": "J144751",
-      "total_value": 10000.0,
-      "points": 1,
-      "victim": {
-        "character_id": 2124076736,
-        "name": "Onamon Askiras",
-        "corporation_id": 98758017,
-        "corporation_name": "Cryonic Origin",
-        "ship_type_id": 670,
-        "ship_name": "Capsule"
-      },
-      "officers": [
-        {
-          "character_id": 2120817710,
-          "name": "Muh Mabebu",
-          "final_blow": true,
-          "damage_done": 461,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        },
-        {
-          "character_id": 204180361,
-          "name": "Raythor Venthian",
-          "final_blow": false,
-          "damage_done": 0,
-          "ship_type_id": 85087,
-          "ship_name": "Tholos"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140414910,
-      "time": "2026-12-08T03:55:23Z",
-      "system_id": 31001182,
-      "system_name": "J144751",
-      "total_value": 81274319.2,
-      "points": 1,
-      "victim": {
-        "character_id": 2124076736,
-        "name": "Onamon Askiras",
-        "corporation_id": 98758017,
-        "corporation_name": "Cryonic Origin",
-        "ship_type_id": 11192,
-        "ship_name": "Buzzard"
-      },
-      "officers": [
-        {
-          "character_id": 204180361,
-          "name": "Raythor Venthian",
-          "final_blow": true,
-          "damage_done": 647,
-          "ship_type_id": 85087,
-          "ship_name": "Tholos"
-        },
-        {
-          "character_id": 2120817710,
-          "name": "Muh Mabebu",
-          "final_blow": false,
-          "damage_done": 817,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140413580,
-      "time": "2026-12-08T01:57:26Z",
-      "system_id": 31000368,
-      "system_name": "J105951",
-      "total_value": 497130.81,
-      "points": 1,
-      "victim": {
-        "character_id": 2124710216,
-        "name": "Touched",
-        "corporation_id": 1000045,
-        "corporation_name": "Science and Trade Institute",
-        "ship_type_id": 670,
-        "ship_name": "Capsule"
-      },
-      "officers": [
-        {
-          "character_id": 2120817710,
-          "name": "Muh Mabebu",
-          "final_blow": true,
-          "damage_done": 424,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140413577,
-      "time": "2026-12-08T01:57:18Z",
-      "system_id": 31000368,
-      "system_name": "J105951",
-      "total_value": 2109520.1,
-      "points": 10,
-      "victim": {
-        "character_id": 2124710216,
-        "name": "Touched",
-        "corporation_id": 1000045,
-        "corporation_name": "Science and Trade Institute",
-        "ship_type_id": 583,
-        "ship_name": "Condor"
-      },
-      "officers": [
-        {
-          "character_id": 2120817710,
-          "name": "Muh Mabebu",
-          "final_blow": true,
-          "damage_done": 1040,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140407082,
-      "time": "2026-12-07T18:10:33Z",
-      "system_id": 31000518,
-      "system_name": "J132052",
-      "total_value": 10000.0,
-      "points": 1,
-      "victim": {
-        "character_id": 2123480857,
-        "name": "El shakira",
-        "corporation_id": 1000165,
-        "corporation_name": "Hedion University",
-        "ship_type_id": 670,
-        "ship_name": "Capsule"
-      },
-      "officers": [
-        {
-          "character_id": 90817965,
-          "name": "James Henry Rooster",
-          "final_blow": true,
-          "damage_done": 433,
-          "ship_type_id": 85087,
-          "ship_name": "Tholos"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140407079,
-      "time": "2026-12-07T18:09:47Z",
-      "system_id": 31000518,
-      "system_name": "J132052",
-      "total_value": 9002884.3,
-      "points": 3,
-      "victim": {
-        "character_id": 2123480857,
-        "name": "El shakira",
-        "corporation_id": 1000165,
-        "corporation_name": "Hedion University",
-        "ship_type_id": 32880,
-        "ship_name": "Venture"
-      },
-      "officers": [
-        {
-          "character_id": 90817965,
-          "name": "James Henry Rooster",
-          "final_blow": true,
-          "damage_done": 586,
-          "ship_type_id": 85087,
-          "ship_name": "Tholos"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140406572,
-      "time": "2026-12-07T17:35:33Z",
-      "system_id": 31000518,
-      "system_name": "J132052",
-      "total_value": 10000.0,
-      "points": 1,
-      "victim": {
-        "character_id": 2124877240,
-        "name": "PNL01",
-        "corporation_id": 98770682,
-        "corporation_name": "Alenox Industries",
-        "ship_type_id": 670,
-        "ship_name": "Capsule"
-      },
-      "officers": [
-        {
-          "character_id": 90817965,
-          "name": "James Henry Rooster",
-          "final_blow": true,
-          "damage_done": 432,
-          "ship_type_id": 85087,
-          "ship_name": "Tholos"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140406540,
-      "time": "2026-12-07T17:33:54Z",
-      "system_id": 31000518,
-      "system_name": "J132052",
-      "total_value": 1943349.35,
-      "points": 1,
-      "victim": {
-        "character_id": 2124877240,
-        "name": "PNL01",
-        "corporation_id": 98770682,
-        "corporation_name": "Alenox Industries",
-        "ship_type_id": 605,
-        "ship_name": "Heron"
-      },
-      "officers": [
-        {
-          "character_id": 90817965,
-          "name": "James Henry Rooster",
-          "final_blow": true,
-          "damage_done": 932,
-          "ship_type_id": 85087,
-          "ship_name": "Tholos"
         }
       ]
     }
