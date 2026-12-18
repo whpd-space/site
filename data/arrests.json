@@ -1,9 +1,9 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-17T06:48:43Z",
+  "generated_at": "2026-12-18T06:05:54Z",
   "window": {
-    "start": "2026-12-10T06:48:43Z",
-    "end": "2026-12-17T06:48:43Z",
+    "start": "2026-12-11T06:05:54Z",
+    "end": "2026-12-18T06:05:54Z",
     "seconds": 604800
   },
   "source": {
@@ -14,34 +14,34 @@
     "membership": "zKillboard character stats info"
   },
   "summary": {
-    "arrests": 76,
-    "suspects": 43,
-    "systems_protected": 33,
-    "total_value": 6614271299.8
+    "arrests": 75,
+    "suspects": 42,
+    "systems_protected": 32,
+    "total_value": 5872507997.98
   },
   "rankings": [
     {
       "character_id": 2120817710,
       "name": "Muh Mabebu",
-      "arrests": 27,
+      "arrests": 28,
       "final_blows": 25,
-      "case_value": 2382191176.87,
+      "case_value": 1647576600.86,
       "placement": 1
     },
     {
       "character_id": 204180361,
       "name": "Raythor Venthian",
-      "arrests": 24,
-      "final_blows": 19,
-      "case_value": 3363834386.2,
+      "arrests": 25,
+      "final_blows": 20,
+      "case_value": 2613308370.39,
       "placement": 2
     },
     {
       "character_id": 90817965,
       "name": "James Henry Rooster",
-      "arrests": 12,
-      "final_blows": 6,
-      "case_value": 313075954.71,
+      "arrests": 10,
+      "final_blows": 2,
+      "case_value": 329191310.37,
       "placement": 3
     },
     {
@@ -61,19 +61,19 @@
       "placement": 5
     },
     {
+      "character_id": 2121531380,
+      "name": "Richard Darkstar",
+      "arrests": 7,
+      "final_blows": 0,
+      "case_value": 286254904.01,
+      "placement": 6
+    },
+    {
       "character_id": 2112653898,
       "name": "BranderBuddy Lemmont",
       "arrests": 6,
       "final_blows": 6,
       "case_value": 22044282.05,
-      "placement": 6
-    },
-    {
-      "character_id": 2121531380,
-      "name": "Richard Darkstar",
-      "arrests": 6,
-      "final_blows": 0,
-      "case_value": 258611833.31,
       "placement": 7
     },
     {
@@ -145,6 +145,24 @@
       "placement": 1
     },
     {
+      "character_id": 2124904230,
+      "name": "Fmrgm Endy",
+      "corporation_id": 1000044,
+      "corporation_name": "School of Applied Knowledge",
+      "arrests": 4,
+      "total_value": 13328054.64,
+      "most_expensive_loss": {
+        "killmail_id": 140552118,
+        "time": "2026-12-15T03:21:10Z",
+        "total_value": 8893086.63,
+        "ship_type_id": 605,
+        "ship_name": "Heron",
+        "system_id": 31000836,
+        "system_name": "J133049"
+      },
+      "placement": 2
+    },
+    {
       "character_id": 92788987,
       "name": "Suin Benuse",
       "corporation_id": 98302952,
@@ -160,7 +178,7 @@
         "system_id": 31000387,
         "system_name": "J104008"
       },
-      "placement": 2
+      "placement": 3
     },
     {
       "character_id": 2123270239,
@@ -177,24 +195,6 @@
         "ship_name": "Capsule",
         "system_id": 31001329,
         "system_name": "J162010"
-      },
-      "placement": 3
-    },
-    {
-      "character_id": 2124839681,
-      "name": "Ayejacx009",
-      "corporation_id": 98832686,
-      "corporation_name": "Hudson’s Bay Co-operative",
-      "arrests": 2,
-      "total_value": 782558075.74,
-      "most_expensive_loss": {
-        "killmail_id": 140468291,
-        "time": "2026-12-11T00:16:56Z",
-        "total_value": 689667766.52,
-        "ship_type_id": 29984,
-        "ship_name": "Tengu",
-        "system_id": 31000258,
-        "system_name": "J213932"
       },
       "placement": 4
     },
@@ -385,6 +385,84 @@
     }
   ],
   "arrests": [
+    {
+      "killmail_id": 140603162,
+      "time": "2026-12-18T04:48:39Z",
+      "system_id": 31000764,
+      "system_name": "J233839",
+      "total_value": 20290429.03,
+      "points": 1,
+      "victim": {
+        "character_id": 2118997613,
+        "name": "TiberianSun371AlexW",
+        "corporation_id": 98604876,
+        "corporation_name": "Holey Amarrian Inquisition",
+        "ship_type_id": 32880,
+        "ship_name": "Venture"
+      },
+      "officers": [
+        {
+          "character_id": 2120817710,
+          "name": "Muh Mabebu",
+          "final_blow": true,
+          "damage_done": 905,
+          "ship_type_id": 44993,
+          "ship_name": "Pacifier"
+        }
+      ]
+    },
+    {
+      "killmail_id": 140601984,
+      "time": "2026-12-18T02:44:02Z",
+      "system_id": 31001073,
+      "system_name": "J121856",
+      "total_value": 10000.0,
+      "points": 1,
+      "victim": {
+        "character_id": 2124904230,
+        "name": "Fmrgm Endy",
+        "corporation_id": 1000044,
+        "corporation_name": "School of Applied Knowledge",
+        "ship_type_id": 670,
+        "ship_name": "Capsule"
+      },
+      "officers": [
+        {
+          "character_id": 204180361,
+          "name": "Raythor Venthian",
+          "final_blow": true,
+          "damage_done": 413,
+          "ship_type_id": 85087,
+          "ship_name": "Tholos"
+        }
+      ]
+    },
+    {
+      "killmail_id": 140601959,
+      "time": "2026-12-18T02:42:52Z",
+      "system_id": 31001073,
+      "system_name": "J121856",
+      "total_value": 4378989.23,
+      "points": 1,
+      "victim": {
+        "character_id": 2124904230,
+        "name": "Fmrgm Endy",
+        "corporation_id": 1000044,
+        "corporation_name": "School of Applied Knowledge",
+        "ship_type_id": 605,
+        "ship_name": "Heron"
+      },
+      "officers": [
+        {
+          "character_id": 204180361,
+          "name": "Raythor Venthian",
+          "final_blow": true,
+          "damage_done": 860,
+          "ship_type_id": 85087,
+          "ship_name": "Tholos"
+        }
+      ]
+    },
     {
       "killmail_id": 140586624,
       "time": "2026-12-17T04:33:32Z",
@@ -1464,6 +1542,90 @@
       ]
     },
     {
+      "killmail_id": 140528959,
+      "time": "2026-12-13T20:01:58Z",
+      "system_id": 31000946,
+      "system_name": "J111856",
+      "total_value": 10000.0,
+      "points": 1,
+      "victim": {
+        "character_id": 2124893174,
+        "name": "Sara RedCarter",
+        "corporation_id": 98840883,
+        "corporation_name": "Pikachu Corp",
+        "ship_type_id": 670,
+        "ship_name": "Capsule"
+      },
+      "officers": [
+        {
+          "character_id": 90817965,
+          "name": "James Henry Rooster",
+          "final_blow": false,
+          "damage_done": 0,
+          "ship_type_id": 11190,
+          "ship_name": "Sentinel"
+        },
+        {
+          "character_id": 2120817710,
+          "name": "Muh Mabebu",
+          "final_blow": false,
+          "damage_done": 0,
+          "ship_type_id": 33697,
+          "ship_name": "Prospect"
+        }
+      ]
+    },
+    {
+      "killmail_id": 140528930,
+      "time": "2026-12-13T20:00:28Z",
+      "system_id": 31000946,
+      "system_name": "J111856",
+      "total_value": 27643070.7,
+      "points": 1,
+      "victim": {
+        "character_id": 2124893174,
+        "name": "Sara RedCarter",
+        "corporation_id": 98840883,
+        "corporation_name": "Pikachu Corp",
+        "ship_type_id": 89240,
+        "ship_name": "Pioneer"
+      },
+      "officers": [
+        {
+          "character_id": 90817965,
+          "name": "James Henry Rooster",
+          "final_blow": false,
+          "damage_done": 0,
+          "ship_type_id": 11190,
+          "ship_name": "Sentinel"
+        },
+        {
+          "character_id": 2120817710,
+          "name": "Muh Mabebu",
+          "final_blow": false,
+          "damage_done": 1390,
+          "ship_type_id": 33697,
+          "ship_name": "Prospect"
+        },
+        {
+          "character_id": 204180361,
+          "name": "Raythor Venthian",
+          "final_blow": false,
+          "damage_done": 0,
+          "ship_type_id": 22456,
+          "ship_name": "Sabre"
+        },
+        {
+          "character_id": 2121531380,
+          "name": "Richard Darkstar",
+          "final_blow": false,
+          "damage_done": 1701,
+          "ship_type_id": 17841,
+          "ship_name": "Federation Navy Comet"
+        }
+      ]
+    },
+    {
       "killmail_id": 140528782,
       "time": "2026-12-13T19:53:29Z",
       "system_id": 31000082,
@@ -2426,178 +2588,6 @@
           "damage_done": 945,
           "ship_type_id": 85087,
           "ship_name": "Tholos"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140468295,
-      "time": "2026-12-11T00:17:19Z",
-      "system_id": 31000258,
-      "system_name": "J213932",
-      "total_value": 92890309.22,
-      "points": 1,
-      "victim": {
-        "character_id": 2124839681,
-        "name": "Ayejacx009",
-        "corporation_id": 98832686,
-        "corporation_name": "Hudson’s Bay Co-operative",
-        "ship_type_id": 670,
-        "ship_name": "Capsule"
-      },
-      "officers": [
-        {
-          "character_id": 2120817710,
-          "name": "Muh Mabebu",
-          "final_blow": true,
-          "damage_done": 443,
-          "ship_type_id": 85087,
-          "ship_name": "Tholos"
-        },
-        {
-          "character_id": 204180361,
-          "name": "Raythor Venthian",
-          "final_blow": false,
-          "damage_done": 0,
-          "ship_type_id": 29990,
-          "ship_name": "Loki"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140468291,
-      "time": "2026-12-11T00:16:56Z",
-      "system_id": 31000258,
-      "system_name": "J213932",
-      "total_value": 689667766.52,
-      "points": 33,
-      "victim": {
-        "character_id": 2124839681,
-        "name": "Ayejacx009",
-        "corporation_id": 98832686,
-        "corporation_name": "Hudson’s Bay Co-operative",
-        "ship_type_id": 29984,
-        "ship_name": "Tengu"
-      },
-      "officers": [
-        {
-          "character_id": 204180361,
-          "name": "Raythor Venthian",
-          "final_blow": true,
-          "damage_done": 7182,
-          "ship_type_id": 29990,
-          "ship_name": "Loki"
-        },
-        {
-          "character_id": 2120817710,
-          "name": "Muh Mabebu",
-          "final_blow": false,
-          "damage_done": 3771,
-          "ship_type_id": 85087,
-          "ship_name": "Tholos"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140467319,
-      "time": "2026-12-10T22:36:39Z",
-      "system_id": 31000587,
-      "system_name": "J152825",
-      "total_value": 51230.91,
-      "points": 1,
-      "victim": {
-        "character_id": 2124883603,
-        "name": "Ceyik Selarom",
-        "corporation_id": 1000115,
-        "corporation_name": "University of Caille",
-        "ship_type_id": 670,
-        "ship_name": "Capsule"
-      },
-      "officers": [
-        {
-          "character_id": 90817965,
-          "name": "James Henry Rooster",
-          "final_blow": true,
-          "damage_done": 439,
-          "ship_type_id": 29990,
-          "ship_name": "Loki"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140467314,
-      "time": "2026-12-10T22:36:21Z",
-      "system_id": 31000587,
-      "system_name": "J152825",
-      "total_value": 721150.57,
-      "points": 4,
-      "victim": {
-        "character_id": 2124883603,
-        "name": "Ceyik Selarom",
-        "corporation_id": 1000115,
-        "corporation_name": "University of Caille",
-        "ship_type_id": 594,
-        "ship_name": "Incursus"
-      },
-      "officers": [
-        {
-          "character_id": 90817965,
-          "name": "James Henry Rooster",
-          "final_blow": true,
-          "damage_done": 1240,
-          "ship_type_id": 29990,
-          "ship_name": "Loki"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140465531,
-      "time": "2026-12-10T21:00:52Z",
-      "system_id": 31001425,
-      "system_name": "J152255",
-      "total_value": 10000.0,
-      "points": 1,
-      "victim": {
-        "character_id": 96192401,
-        "name": "Chatter Box",
-        "corporation_id": 1000044,
-        "corporation_name": "School of Applied Knowledge",
-        "ship_type_id": 670,
-        "ship_name": "Capsule"
-      },
-      "officers": [
-        {
-          "character_id": 90817965,
-          "name": "James Henry Rooster",
-          "final_blow": true,
-          "damage_done": 433,
-          "ship_type_id": 29990,
-          "ship_name": "Loki"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140465493,
-      "time": "2026-12-10T20:59:44Z",
-      "system_id": 31001425,
-      "system_name": "J152255",
-      "total_value": 10755333.56,
-      "points": 3,
-      "victim": {
-        "character_id": 96192401,
-        "name": "Chatter Box",
-        "corporation_id": 1000044,
-        "corporation_name": "School of Applied Knowledge",
-        "ship_type_id": 32880,
-        "ship_name": "Venture"
-      },
-      "officers": [
-        {
-          "character_id": 90817965,
-          "name": "James Henry Rooster",
-          "final_blow": true,
-          "damage_done": 618,
-          "ship_type_id": 29990,
-          "ship_name": "Loki"
         }
       ]
     }
