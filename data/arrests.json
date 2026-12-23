@@ -1,9 +1,9 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-22T07:13:55Z",
+  "generated_at": "2026-12-23T06:48:53Z",
   "window": {
-    "start": "2026-12-15T07:13:55Z",
-    "end": "2026-12-22T07:13:55Z",
+    "start": "2026-12-16T06:48:53Z",
+    "end": "2026-12-23T06:48:53Z",
     "seconds": 604800
   },
   "source": {
@@ -14,26 +14,26 @@
     "membership": "zKillboard character stats info"
   },
   "summary": {
-    "arrests": 48,
-    "suspects": 31,
-    "systems_protected": 27,
-    "total_value": 3607495494.73
+    "arrests": 45,
+    "suspects": 29,
+    "systems_protected": 25,
+    "total_value": 3643304774.74
   },
   "rankings": [
     {
       "character_id": 2120817710,
       "name": "Muh Mabebu",
-      "arrests": 27,
-      "final_blows": 24,
-      "case_value": 1515963972.22,
+      "arrests": 26,
+      "final_blows": 21,
+      "case_value": 1747828787.8,
       "placement": 1
     },
     {
       "character_id": 96847792,
       "name": "Vinnegar Douche",
-      "arrests": 11,
-      "final_blows": 10,
-      "case_value": 1849190565.02,
+      "arrests": 10,
+      "final_blows": 9,
+      "case_value": 1685884697.96,
       "placement": 2
     },
     {
@@ -77,11 +77,11 @@
       "placement": 7
     },
     {
-      "character_id": 204180361,
-      "name": "Raythor Venthian",
+      "character_id": 2112653898,
+      "name": "BranderBuddy Lemmont",
       "arrests": 3,
-      "final_blows": 3,
-      "case_value": 37138657.74,
+      "final_blows": 1,
+      "case_value": 386978544.99,
       "placement": 8
     },
     {
@@ -93,12 +93,28 @@
       "placement": 9
     },
     {
-      "character_id": 2112653898,
-      "name": "BranderBuddy Lemmont",
-      "arrests": 1,
-      "final_blows": 1,
-      "case_value": 11114867.52,
+      "character_id": 204180361,
+      "name": "Raythor Venthian",
+      "arrests": 2,
+      "final_blows": 2,
+      "case_value": 4388989.23,
       "placement": 10
+    },
+    {
+      "character_id": 2120163218,
+      "name": "BLiTzD86",
+      "arrests": 2,
+      "final_blows": 1,
+      "case_value": 375863677.47,
+      "placement": 11
+    },
+    {
+      "character_id": 2116627622,
+      "name": "Phyve Solette",
+      "arrests": 2,
+      "final_blows": 1,
+      "case_value": 241533656.34,
+      "placement": 12
     }
   ],
   "dirtbags": [
@@ -157,24 +173,6 @@
       "placement": 3
     },
     {
-      "character_id": 2114648977,
-      "name": "MagicAce Evingod",
-      "corporation_id": 98584386,
-      "corporation_name": "BlackStone Industries Inc.",
-      "arrests": 2,
-      "total_value": 143086590.91,
-      "most_expensive_loss": {
-        "killmail_id": 140570438,
-        "time": "2026-12-16T05:24:56Z",
-        "total_value": 143076590.91,
-        "ship_type_id": 11188,
-        "ship_name": "Anathema",
-        "system_id": 31001159,
-        "system_name": "J164104"
-      },
-      "placement": 4
-    },
-    {
       "character_id": 91493211,
       "name": "Funny Astronaut",
       "corporation_id": 1000107,
@@ -189,6 +187,24 @@
         "ship_name": "Capsule",
         "system_id": 31000970,
         "system_name": "J114330"
+      },
+      "placement": 4
+    },
+    {
+      "character_id": 618192341,
+      "name": "Babette LaRoux",
+      "corporation_id": 98808506,
+      "corporation_name": "Inuyasha Industries",
+      "arrests": 2,
+      "total_value": 134350021.13,
+      "most_expensive_loss": {
+        "killmail_id": 140706922,
+        "time": "2026-12-23T04:47:27Z",
+        "total_value": 134340021.13,
+        "ship_type_id": 17476,
+        "ship_name": "Covetor",
+        "system_id": 31001499,
+        "system_name": "J212417"
       },
       "placement": 5
     },
@@ -287,8 +303,8 @@
     {
       "system_id": 31000518,
       "system_name": "J132052",
-      "arrests": 5,
-      "total_value": 995774255.25,
+      "arrests": 4,
+      "total_value": 832468388.19,
       "top_killmail": {
         "killmail_id": 140578338,
         "time": "2026-12-16T17:59:25Z",
@@ -298,6 +314,21 @@
         "ship_name": "Buzzard"
       },
       "placement": 1
+    },
+    {
+      "system_id": 31001499,
+      "system_name": "J212417",
+      "arrests": 3,
+      "total_value": 375873677.47,
+      "top_killmail": {
+        "killmail_id": 140706927,
+        "time": "2026-12-23T04:48:16Z",
+        "total_value": 241523656.34,
+        "victim_name": "Kagome Higurashl",
+        "ship_type_id": 42244,
+        "ship_name": "Porpoise"
+      },
+      "placement": 2
     },
     {
       "system_id": 31000404,
@@ -312,7 +343,7 @@
         "ship_type_id": 11993,
         "ship_name": "Cerberus"
       },
-      "placement": 2
+      "placement": 3
     },
     {
       "system_id": 31000577,
@@ -327,7 +358,7 @@
         "ship_type_id": 33468,
         "ship_name": "Astero"
       },
-      "placement": 3
+      "placement": 4
     },
     {
       "system_id": 31000281,
@@ -342,25 +373,136 @@
         "ship_type_id": 77114,
         "ship_name": "Metamorphosis"
       },
-      "placement": 4
-    },
-    {
-      "system_id": 31000527,
-      "system_name": "J114306",
-      "arrests": 2,
-      "total_value": 175578584.4,
-      "top_killmail": {
-        "killmail_id": 140634370,
-        "time": "2026-12-19T17:44:53Z",
-        "total_value": 90189087.56,
-        "victim_name": "Krugga",
-        "ship_type_id": 607,
-        "ship_name": "Imicus"
-      },
       "placement": 5
     }
   ],
   "arrests": [
+    {
+      "killmail_id": 140706936,
+      "time": "2026-12-23T04:48:50Z",
+      "system_id": 31001499,
+      "system_name": "J212417",
+      "total_value": 10000.0,
+      "points": 1,
+      "victim": {
+        "character_id": 618192341,
+        "name": "Babette LaRoux",
+        "corporation_id": 98808506,
+        "corporation_name": "Inuyasha Industries",
+        "ship_type_id": 670,
+        "ship_name": "Capsule"
+      },
+      "officers": [
+        {
+          "character_id": 2120817710,
+          "name": "Muh Mabebu",
+          "final_blow": true,
+          "damage_done": 450,
+          "ship_type_id": 44993,
+          "ship_name": "Pacifier"
+        },
+        {
+          "character_id": 2116627622,
+          "name": "Phyve Solette",
+          "final_blow": false,
+          "damage_done": 0,
+          "ship_type_id": 29988,
+          "ship_name": "Proteus"
+        }
+      ]
+    },
+    {
+      "killmail_id": 140706927,
+      "time": "2026-12-23T04:48:16Z",
+      "system_id": 31001499,
+      "system_name": "J212417",
+      "total_value": 241523656.34,
+      "points": 4,
+      "victim": {
+        "character_id": 2115705112,
+        "name": "Kagome Higurashl",
+        "corporation_id": 98808506,
+        "corporation_name": "Inuyasha Industries",
+        "ship_type_id": 42244,
+        "ship_name": "Porpoise"
+      },
+      "officers": [
+        {
+          "character_id": 2116627622,
+          "name": "Phyve Solette",
+          "final_blow": true,
+          "damage_done": 7825,
+          "ship_type_id": 29988,
+          "ship_name": "Proteus"
+        },
+        {
+          "character_id": 2120163218,
+          "name": "BLiTzD86",
+          "final_blow": false,
+          "damage_done": 12968,
+          "ship_type_id": 85087,
+          "ship_name": "Tholos"
+        },
+        {
+          "character_id": 2112653898,
+          "name": "BranderBuddy Lemmont",
+          "final_blow": false,
+          "damage_done": 10833,
+          "ship_type_id": 12034,
+          "ship_name": "Hound"
+        },
+        {
+          "character_id": 2120817710,
+          "name": "Muh Mabebu",
+          "final_blow": false,
+          "damage_done": 1410,
+          "ship_type_id": 44993,
+          "ship_name": "Pacifier"
+        }
+      ]
+    },
+    {
+      "killmail_id": 140706922,
+      "time": "2026-12-23T04:47:27Z",
+      "system_id": 31001499,
+      "system_name": "J212417",
+      "total_value": 134340021.13,
+      "points": 1,
+      "victim": {
+        "character_id": 618192341,
+        "name": "Babette LaRoux",
+        "corporation_id": 98808506,
+        "corporation_name": "Inuyasha Industries",
+        "ship_type_id": 17476,
+        "ship_name": "Covetor"
+      },
+      "officers": [
+        {
+          "character_id": 2120163218,
+          "name": "BLiTzD86",
+          "final_blow": true,
+          "damage_done": 761,
+          "ship_type_id": 85087,
+          "ship_name": "Tholos"
+        },
+        {
+          "character_id": 2112653898,
+          "name": "BranderBuddy Lemmont",
+          "final_blow": false,
+          "damage_done": 7392,
+          "ship_type_id": 12034,
+          "ship_name": "Hound"
+        },
+        {
+          "character_id": 2120817710,
+          "name": "Muh Mabebu",
+          "final_blow": false,
+          "damage_done": 2073,
+          "ship_type_id": 44993,
+          "ship_name": "Pacifier"
+        }
+      ]
+    },
     {
       "killmail_id": 140687547,
       "time": "2026-12-22T02:58:24Z",
@@ -1624,162 +1766,6 @@
           "name": "Vinnegar Douche",
           "final_blow": true,
           "damage_done": 1360,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140570447,
-      "time": "2026-12-16T05:26:13Z",
-      "system_id": 31001159,
-      "system_name": "J164104",
-      "total_value": 10000.0,
-      "points": 1,
-      "victim": {
-        "character_id": 2114648977,
-        "name": "MagicAce Evingod",
-        "corporation_id": 98584386,
-        "corporation_name": "BlackStone Industries Inc.",
-        "ship_type_id": 670,
-        "ship_name": "Capsule"
-      },
-      "officers": [
-        {
-          "character_id": 2120817710,
-          "name": "Muh Mabebu",
-          "final_blow": true,
-          "damage_done": 461,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140570438,
-      "time": "2026-12-16T05:24:56Z",
-      "system_id": 31001159,
-      "system_name": "J164104",
-      "total_value": 143076590.91,
-      "points": 1,
-      "victim": {
-        "character_id": 2114648977,
-        "name": "MagicAce Evingod",
-        "corporation_id": 98584386,
-        "corporation_name": "BlackStone Industries Inc.",
-        "ship_type_id": 11188,
-        "ship_name": "Anathema"
-      },
-      "officers": [
-        {
-          "character_id": 2120817710,
-          "name": "Muh Mabebu",
-          "final_blow": true,
-          "damage_done": 1529,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140569530,
-      "time": "2026-12-16T03:52:44Z",
-      "system_id": 31000175,
-      "system_name": "J165901",
-      "total_value": 10000.0,
-      "points": 1,
-      "victim": {
-        "character_id": 2124922431,
-        "name": "jherel collado sexto",
-        "corporation_id": 1000169,
-        "corporation_name": "Center for Advanced Studies",
-        "ship_type_id": 670,
-        "ship_name": "Capsule"
-      },
-      "officers": [
-        {
-          "character_id": 2120817710,
-          "name": "Muh Mabebu",
-          "final_blow": true,
-          "damage_done": 418,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140569507,
-      "time": "2026-12-16T03:50:13Z",
-      "system_id": 31000175,
-      "system_name": "J165901",
-      "total_value": 912270.98,
-      "points": 9,
-      "victim": {
-        "character_id": 2124922431,
-        "name": "jherel collado sexto",
-        "corporation_id": 1000169,
-        "corporation_name": "Center for Advanced Studies",
-        "ship_type_id": 29248,
-        "ship_name": "Magnate"
-      },
-      "officers": [
-        {
-          "character_id": 2120817710,
-          "name": "Muh Mabebu",
-          "final_blow": true,
-          "damage_done": 953,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140567580,
-      "time": "2026-12-16T00:59:02Z",
-      "system_id": 31001181,
-      "system_name": "J164501",
-      "total_value": 32749668.51,
-      "points": 1,
-      "victim": {
-        "character_id": 486979574,
-        "name": "Christian Cross",
-        "corporation_id": 1000107,
-        "corporation_name": "The Scope",
-        "ship_type_id": 670,
-        "ship_name": "Capsule"
-      },
-      "officers": [
-        {
-          "character_id": 204180361,
-          "name": "Raythor Venthian",
-          "final_blow": true,
-          "damage_done": 447,
-          "ship_type_id": 85087,
-          "ship_name": "Tholos"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140567065,
-      "time": "2026-12-16T00:03:09Z",
-      "system_id": 31000518,
-      "system_name": "J132052",
-      "total_value": 163305867.06,
-      "points": 6,
-      "victim": {
-        "character_id": 2124910496,
-        "name": "H3x0rr",
-        "corporation_id": 98850926,
-        "corporation_name": "Eclipse Institute",
-        "ship_type_id": 77114,
-        "ship_name": "Metamorphosis"
-      },
-      "officers": [
-        {
-          "character_id": 96847792,
-          "name": "Vinnegar Douche",
-          "final_blow": true,
-          "damage_done": 1130,
           "ship_type_id": 44993,
           "ship_name": "Pacifier"
         }
