@@ -1,9 +1,9 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-23T06:48:53Z",
+  "generated_at": "2026-12-24T06:56:56Z",
   "window": {
-    "start": "2026-12-16T06:48:53Z",
-    "end": "2026-12-23T06:48:53Z",
+    "start": "2026-12-17T06:56:56Z",
+    "end": "2026-12-24T06:56:56Z",
     "seconds": 604800
   },
   "source": {
@@ -14,26 +14,26 @@
     "membership": "zKillboard character stats info"
   },
   "summary": {
-    "arrests": 45,
-    "suspects": 29,
-    "systems_protected": 25,
-    "total_value": 3643304774.74
+    "arrests": 39,
+    "suspects": 25,
+    "systems_protected": 22,
+    "total_value": 2552999131.91
   },
   "rankings": [
     {
       "character_id": 2120817710,
       "name": "Muh Mabebu",
-      "arrests": 26,
-      "final_blows": 21,
-      "case_value": 1747828787.8,
+      "arrests": 25,
+      "final_blows": 20,
+      "case_value": 1501106400.68,
       "placement": 1
     },
     {
       "character_id": 96847792,
       "name": "Vinnegar Douche",
-      "arrests": 10,
-      "final_blows": 9,
-      "case_value": 1685884697.96,
+      "arrests": 6,
+      "final_blows": 5,
+      "case_value": 853416309.77,
       "placement": 2
     },
     {
@@ -77,20 +77,12 @@
       "placement": 7
     },
     {
-      "character_id": 2112653898,
-      "name": "BranderBuddy Lemmont",
-      "arrests": 3,
-      "final_blows": 1,
-      "case_value": 386978544.99,
-      "placement": 8
-    },
-    {
       "character_id": 1922855106,
       "name": "10of15",
       "arrests": 3,
       "final_blows": 0,
       "case_value": 149631565.09,
-      "placement": 9
+      "placement": 8
     },
     {
       "character_id": 204180361,
@@ -98,7 +90,7 @@
       "arrests": 2,
       "final_blows": 2,
       "case_value": 4388989.23,
-      "placement": 10
+      "placement": 9
     },
     {
       "character_id": 2120163218,
@@ -106,7 +98,7 @@
       "arrests": 2,
       "final_blows": 1,
       "case_value": 375863677.47,
-      "placement": 11
+      "placement": 10
     },
     {
       "character_id": 2116627622,
@@ -114,28 +106,18 @@
       "arrests": 2,
       "final_blows": 1,
       "case_value": 241533656.34,
+      "placement": 11
+    },
+    {
+      "character_id": 2112653898,
+      "name": "BranderBuddy Lemmont",
+      "arrests": 2,
+      "final_blows": 0,
+      "case_value": 375863677.47,
       "placement": 12
     }
   ],
   "dirtbags": [
-    {
-      "character_id": 93196728,
-      "name": "Rick Nixon",
-      "corporation_id": 98575203,
-      "corporation_name": "Dark Venture Corporation",
-      "arrests": 2,
-      "total_value": 767316238.73,
-      "most_expensive_loss": {
-        "killmail_id": 140578338,
-        "time": "2026-12-16T17:59:25Z",
-        "total_value": 694020405.4,
-        "ship_type_id": 11192,
-        "ship_name": "Buzzard",
-        "system_id": 31000518,
-        "system_name": "J132052"
-      },
-      "placement": 1
-    },
     {
       "character_id": 2124897583,
       "name": "Kotemari",
@@ -152,7 +134,7 @@
         "system_id": 31000577,
         "system_name": "J214238"
       },
-      "placement": 2
+      "placement": 1
     },
     {
       "character_id": 91755881,
@@ -170,7 +152,7 @@
         "system_id": 31000281,
         "system_name": "J133128"
       },
-      "placement": 3
+      "placement": 2
     },
     {
       "character_id": 91493211,
@@ -188,7 +170,7 @@
         "system_id": 31000970,
         "system_name": "J114330"
       },
-      "placement": 4
+      "placement": 3
     },
     {
       "character_id": 618192341,
@@ -206,7 +188,7 @@
         "system_id": 31001499,
         "system_name": "J212417"
       },
-      "placement": 5
+      "placement": 4
     },
     {
       "character_id": 95497501,
@@ -224,25 +206,7 @@
         "system_id": 31000404,
         "system_name": "J153627"
       },
-      "placement": 6
-    },
-    {
-      "character_id": 2124816047,
-      "name": "Ronan Kessith",
-      "corporation_id": 98802001,
-      "corporation_name": "Empyrean Academy",
-      "arrests": 2,
-      "total_value": 65152149.46,
-      "most_expensive_loss": {
-        "killmail_id": 140583957,
-        "time": "2026-12-17T00:34:11Z",
-        "total_value": 65108982.25,
-        "ship_type_id": 11188,
-        "ship_name": "Anathema",
-        "system_id": 31000518,
-        "system_name": "J132052"
-      },
-      "placement": 7
+      "placement": 5
     },
     {
       "character_id": 2124786351,
@@ -260,7 +224,7 @@
         "system_id": 31001300,
         "system_name": "J170656"
       },
-      "placement": 8
+      "placement": 6
     },
     {
       "character_id": 2124920554,
@@ -278,7 +242,7 @@
         "system_id": 31000176,
         "system_name": "J152006"
       },
-      "placement": 9
+      "placement": 7
     },
     {
       "character_id": 2121644282,
@@ -296,25 +260,46 @@
         "system_id": 31000592,
         "system_name": "J233129"
       },
+      "placement": 8
+    },
+    {
+      "character_id": 2124929580,
+      "name": "DBrodex",
+      "corporation_id": 1000045,
+      "corporation_name": "Science and Trade Institute",
+      "arrests": 2,
+      "total_value": 26613324.2,
+      "most_expensive_loss": {
+        "killmail_id": 140663506,
+        "time": "2026-12-20T20:05:08Z",
+        "total_value": 26603324.2,
+        "ship_type_id": 605,
+        "ship_name": "Heron",
+        "system_id": 31000463,
+        "system_name": "J211915"
+      },
+      "placement": 9
+    },
+    {
+      "character_id": 2124904230,
+      "name": "Fmrgm Endy",
+      "corporation_id": 1000044,
+      "corporation_name": "School of Applied Knowledge",
+      "arrests": 2,
+      "total_value": 4388989.23,
+      "most_expensive_loss": {
+        "killmail_id": 140601959,
+        "time": "2026-12-18T02:42:52Z",
+        "total_value": 4378989.23,
+        "ship_type_id": 605,
+        "ship_name": "Heron",
+        "system_id": 31001073,
+        "system_name": "J121856"
+      },
       "placement": 10
     }
   ],
   "hotspots": [
-    {
-      "system_id": 31000518,
-      "system_name": "J132052",
-      "arrests": 4,
-      "total_value": 832468388.19,
-      "top_killmail": {
-        "killmail_id": 140578338,
-        "time": "2026-12-16T17:59:25Z",
-        "total_value": 694020405.4,
-        "victim_name": "Rick Nixon",
-        "ship_type_id": 11192,
-        "ship_name": "Buzzard"
-      },
-      "placement": 1
-    },
     {
       "system_id": 31001499,
       "system_name": "J212417",
@@ -328,7 +313,7 @@
         "ship_type_id": 42244,
         "ship_name": "Porpoise"
       },
-      "placement": 2
+      "placement": 1
     },
     {
       "system_id": 31000404,
@@ -343,7 +328,7 @@
         "ship_type_id": 11993,
         "ship_name": "Cerberus"
       },
-      "placement": 3
+      "placement": 2
     },
     {
       "system_id": 31000577,
@@ -358,7 +343,7 @@
         "ship_type_id": 33468,
         "ship_name": "Astero"
       },
-      "placement": 4
+      "placement": 3
     },
     {
       "system_id": 31000281,
@@ -372,6 +357,21 @@
         "victim_name": "Henrik Thiesant",
         "ship_type_id": 77114,
         "ship_name": "Metamorphosis"
+      },
+      "placement": 4
+    },
+    {
+      "system_id": 31000527,
+      "system_name": "J114306",
+      "arrests": 2,
+      "total_value": 175578584.4,
+      "top_killmail": {
+        "killmail_id": 140634370,
+        "time": "2026-12-19T17:44:53Z",
+        "total_value": 90189087.56,
+        "victim_name": "Krugga",
+        "ship_type_id": 607,
+        "ship_name": "Imicus"
       },
       "placement": 5
     }
@@ -1612,162 +1612,6 @@
           "damage_done": 860,
           "ship_type_id": 85087,
           "ship_name": "Tholos"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140586624,
-      "time": "2026-12-17T04:33:32Z",
-      "system_id": 31000914,
-      "system_name": "J112850",
-      "total_value": 11114867.52,
-      "points": 1,
-      "victim": {
-        "character_id": 2120817710,
-        "name": "Muh Mabebu",
-        "corporation_id": 98653604,
-        "corporation_name": "The Blood Raiders Children's Charity",
-        "ship_type_id": 605,
-        "ship_name": "Heron"
-      },
-      "officers": [
-        {
-          "character_id": 2112653898,
-          "name": "BranderBuddy Lemmont",
-          "final_blow": true,
-          "damage_done": 892,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140584782,
-      "time": "2026-12-17T02:01:13Z",
-      "system_id": 31000513,
-      "system_name": "J135703",
-      "total_value": 246722387.12,
-      "points": 1,
-      "victim": {
-        "character_id": 2124843731,
-        "name": "Oxwigoo",
-        "corporation_id": 98847764,
-        "corporation_name": "Deep Core Compagny",
-        "ship_type_id": 33468,
-        "ship_name": "Astero"
-      },
-      "officers": [
-        {
-          "character_id": 2120817710,
-          "name": "Muh Mabebu",
-          "final_blow": true,
-          "damage_done": 2205,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140583958,
-      "time": "2026-12-17T00:34:18Z",
-      "system_id": 31000518,
-      "system_name": "J132052",
-      "total_value": 43167.21,
-      "points": 1,
-      "victim": {
-        "character_id": 2124816047,
-        "name": "Ronan Kessith",
-        "corporation_id": 98802001,
-        "corporation_name": "Empyrean Academy",
-        "ship_type_id": 670,
-        "ship_name": "Capsule"
-      },
-      "officers": [
-        {
-          "character_id": 96847792,
-          "name": "Vinnegar Douche",
-          "final_blow": true,
-          "damage_done": 450,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140583957,
-      "time": "2026-12-17T00:34:11Z",
-      "system_id": 31000518,
-      "system_name": "J132052",
-      "total_value": 65108982.25,
-      "points": 1,
-      "victim": {
-        "character_id": 2124816047,
-        "name": "Ronan Kessith",
-        "corporation_id": 98802001,
-        "corporation_name": "Empyrean Academy",
-        "ship_type_id": 11188,
-        "ship_name": "Anathema"
-      },
-      "officers": [
-        {
-          "character_id": 96847792,
-          "name": "Vinnegar Douche",
-          "final_blow": true,
-          "damage_done": 1484,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140578342,
-      "time": "2026-12-16T17:59:40Z",
-      "system_id": 31000518,
-      "system_name": "J132052",
-      "total_value": 73295833.33,
-      "points": 1,
-      "victim": {
-        "character_id": 93196728,
-        "name": "Rick Nixon",
-        "corporation_id": 98575203,
-        "corporation_name": "Dark Venture Corporation",
-        "ship_type_id": 670,
-        "ship_name": "Capsule"
-      },
-      "officers": [
-        {
-          "character_id": 96847792,
-          "name": "Vinnegar Douche",
-          "final_blow": true,
-          "damage_done": 458,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140578338,
-      "time": "2026-12-16T17:59:25Z",
-      "system_id": 31000518,
-      "system_name": "J132052",
-      "total_value": 694020405.4,
-      "points": 1,
-      "victim": {
-        "character_id": 93196728,
-        "name": "Rick Nixon",
-        "corporation_id": 98575203,
-        "corporation_name": "Dark Venture Corporation",
-        "ship_type_id": 11192,
-        "ship_name": "Buzzard"
-      },
-      "officers": [
-        {
-          "character_id": 96847792,
-          "name": "Vinnegar Douche",
-          "final_blow": true,
-          "damage_done": 1360,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
         }
       ]
     }
