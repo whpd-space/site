@@ -1,9 +1,9 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-24T06:56:56Z",
+  "generated_at": "2026-12-25T07:17:01Z",
   "window": {
-    "start": "2026-12-17T06:56:56Z",
-    "end": "2026-12-24T06:56:56Z",
+    "start": "2026-12-18T07:17:01Z",
+    "end": "2026-12-25T07:17:01Z",
     "seconds": 604800
   },
   "source": {
@@ -17,7 +17,7 @@
     "arrests": 39,
     "suspects": 25,
     "systems_protected": 22,
-    "total_value": 2552999131.91
+    "total_value": 2535995825.4
   },
   "rankings": [
     {
@@ -25,15 +25,15 @@
       "name": "Muh Mabebu",
       "arrests": 25,
       "final_blows": 20,
-      "case_value": 1501106400.68,
+      "case_value": 1485676686.81,
       "placement": 1
     },
     {
       "character_id": 96847792,
       "name": "Vinnegar Douche",
-      "arrests": 6,
-      "final_blows": 5,
-      "case_value": 853416309.77,
+      "arrests": 8,
+      "final_blows": 7,
+      "case_value": 856231706.36,
       "placement": 2
     },
     {
@@ -85,20 +85,12 @@
       "placement": 8
     },
     {
-      "character_id": 204180361,
-      "name": "Raythor Venthian",
-      "arrests": 2,
-      "final_blows": 2,
-      "case_value": 4388989.23,
-      "placement": 9
-    },
-    {
       "character_id": 2120163218,
       "name": "BLiTzD86",
       "arrests": 2,
       "final_blows": 1,
       "case_value": 375863677.47,
-      "placement": 10
+      "placement": 9
     },
     {
       "character_id": 2116627622,
@@ -106,7 +98,7 @@
       "arrests": 2,
       "final_blows": 1,
       "case_value": 241533656.34,
-      "placement": 11
+      "placement": 10
     },
     {
       "character_id": 2112653898,
@@ -114,7 +106,7 @@
       "arrests": 2,
       "final_blows": 0,
       "case_value": 375863677.47,
-      "placement": 12
+      "placement": 11
     }
   ],
   "dirtbags": [
@@ -281,20 +273,20 @@
       "placement": 9
     },
     {
-      "character_id": 2124904230,
-      "name": "Fmrgm Endy",
-      "corporation_id": 1000044,
-      "corporation_name": "School of Applied Knowledge",
+      "character_id": 2124928847,
+      "name": "00BuTiK00",
+      "corporation_id": 1000169,
+      "corporation_name": "Center for Advanced Studies",
       "arrests": 2,
-      "total_value": 4388989.23,
+      "total_value": 2815396.59,
       "most_expensive_loss": {
-        "killmail_id": 140601959,
-        "time": "2026-12-18T02:42:52Z",
-        "total_value": 4378989.23,
+        "killmail_id": 140734810,
+        "time": "2026-12-24T21:27:15Z",
+        "total_value": 2771289.02,
         "ship_type_id": 605,
         "ship_name": "Heron",
-        "system_id": 31001073,
-        "system_name": "J121856"
+        "system_id": 31001013,
+        "system_name": "J121628"
       },
       "placement": 10
     }
@@ -377,6 +369,84 @@
     }
   ],
   "arrests": [
+    {
+      "killmail_id": 140739760,
+      "time": "2026-12-25T06:02:32Z",
+      "system_id": 31001299,
+      "system_name": "J132226",
+      "total_value": 4860715.16,
+      "points": 1,
+      "victim": {
+        "character_id": 1121322133,
+        "name": "3AM DUPEKTOPA",
+        "corporation_id": 1000049,
+        "corporation_name": "Brutor Tribe",
+        "ship_type_id": 605,
+        "ship_name": "Heron"
+      },
+      "officers": [
+        {
+          "character_id": 2120817710,
+          "name": "Muh Mabebu",
+          "final_blow": true,
+          "damage_done": 937,
+          "ship_type_id": 44993,
+          "ship_name": "Pacifier"
+        }
+      ]
+    },
+    {
+      "killmail_id": 140734817,
+      "time": "2026-12-24T21:27:26Z",
+      "system_id": 31001013,
+      "system_name": "J121628",
+      "total_value": 44107.57,
+      "points": 1,
+      "victim": {
+        "character_id": 2124928847,
+        "name": "00BuTiK00",
+        "corporation_id": 1000169,
+        "corporation_name": "Center for Advanced Studies",
+        "ship_type_id": 670,
+        "ship_name": "Capsule"
+      },
+      "officers": [
+        {
+          "character_id": 96847792,
+          "name": "Vinnegar Douche",
+          "final_blow": true,
+          "damage_done": 418,
+          "ship_type_id": 44993,
+          "ship_name": "Pacifier"
+        }
+      ]
+    },
+    {
+      "killmail_id": 140734810,
+      "time": "2026-12-24T21:27:15Z",
+      "system_id": 31001013,
+      "system_name": "J121628",
+      "total_value": 2771289.02,
+      "points": 1,
+      "victim": {
+        "character_id": 2124928847,
+        "name": "00BuTiK00",
+        "corporation_id": 1000169,
+        "corporation_name": "Center for Advanced Studies",
+        "ship_type_id": 605,
+        "ship_name": "Heron"
+      },
+      "officers": [
+        {
+          "character_id": 96847792,
+          "name": "Vinnegar Douche",
+          "final_blow": true,
+          "damage_done": 1373,
+          "ship_type_id": 44993,
+          "ship_name": "Pacifier"
+        }
+      ]
+    },
     {
       "killmail_id": 140706936,
       "time": "2026-12-23T04:48:50Z",
@@ -1534,84 +1604,6 @@
           "damage_done": 1620,
           "ship_type_id": 44993,
           "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140603162,
-      "time": "2026-12-18T04:48:39Z",
-      "system_id": 31000764,
-      "system_name": "J233839",
-      "total_value": 20290429.03,
-      "points": 1,
-      "victim": {
-        "character_id": 2118997613,
-        "name": "TiberianSun371AlexW",
-        "corporation_id": 98604876,
-        "corporation_name": "Holey Amarrian Inquisition",
-        "ship_type_id": 32880,
-        "ship_name": "Venture"
-      },
-      "officers": [
-        {
-          "character_id": 2120817710,
-          "name": "Muh Mabebu",
-          "final_blow": true,
-          "damage_done": 905,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140601984,
-      "time": "2026-12-18T02:44:02Z",
-      "system_id": 31001073,
-      "system_name": "J121856",
-      "total_value": 10000.0,
-      "points": 1,
-      "victim": {
-        "character_id": 2124904230,
-        "name": "Fmrgm Endy",
-        "corporation_id": 1000044,
-        "corporation_name": "School of Applied Knowledge",
-        "ship_type_id": 670,
-        "ship_name": "Capsule"
-      },
-      "officers": [
-        {
-          "character_id": 204180361,
-          "name": "Raythor Venthian",
-          "final_blow": true,
-          "damage_done": 413,
-          "ship_type_id": 85087,
-          "ship_name": "Tholos"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140601959,
-      "time": "2026-12-18T02:42:52Z",
-      "system_id": 31001073,
-      "system_name": "J121856",
-      "total_value": 4378989.23,
-      "points": 1,
-      "victim": {
-        "character_id": 2124904230,
-        "name": "Fmrgm Endy",
-        "corporation_id": 1000044,
-        "corporation_name": "School of Applied Knowledge",
-        "ship_type_id": 605,
-        "ship_name": "Heron"
-      },
-      "officers": [
-        {
-          "character_id": 204180361,
-          "name": "Raythor Venthian",
-          "final_blow": true,
-          "damage_done": 860,
-          "ship_type_id": 85087,
-          "ship_name": "Tholos"
         }
       ]
     }
