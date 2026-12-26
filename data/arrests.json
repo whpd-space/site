@@ -1,9 +1,9 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-25T07:17:01Z",
+  "generated_at": "2026-12-26T06:54:22Z",
   "window": {
-    "start": "2026-12-18T07:17:01Z",
-    "end": "2026-12-25T07:17:01Z",
+    "start": "2026-12-19T06:54:22Z",
+    "end": "2026-12-26T06:54:22Z",
     "seconds": 604800
   },
   "source": {
@@ -14,26 +14,26 @@
     "membership": "zKillboard character stats info"
   },
   "summary": {
-    "arrests": 39,
-    "suspects": 25,
-    "systems_protected": 22,
-    "total_value": 2535995825.4
+    "arrests": 35,
+    "suspects": 24,
+    "systems_protected": 20,
+    "total_value": 2058281278.86
   },
   "rankings": [
     {
       "character_id": 2120817710,
       "name": "Muh Mabebu",
-      "arrests": 25,
-      "final_blows": 20,
-      "case_value": 1485676686.81,
+      "arrests": 23,
+      "final_blows": 18,
+      "case_value": 1431339672.78,
       "placement": 1
     },
     {
       "character_id": 96847792,
       "name": "Vinnegar Douche",
-      "arrests": 8,
-      "final_blows": 7,
-      "case_value": 856231706.36,
+      "arrests": 6,
+      "final_blows": 3,
+      "case_value": 432854173.85,
       "placement": 2
     },
     {
@@ -69,12 +69,28 @@
       "placement": 6
     },
     {
+      "character_id": 2120163218,
+      "name": "BLiTzD86",
+      "arrests": 4,
+      "final_blows": 2,
+      "case_value": 577704623.28,
+      "placement": 7
+    },
+    {
       "character_id": 987753095,
       "name": "drako markam",
       "arrests": 4,
       "final_blows": 0,
       "case_value": 321475271.72,
-      "placement": 7
+      "placement": 8
+    },
+    {
+      "character_id": 2116627622,
+      "name": "Phyve Solette",
+      "arrests": 3,
+      "final_blows": 2,
+      "case_value": 342694854.38,
+      "placement": 9
     },
     {
       "character_id": 1922855106,
@@ -82,22 +98,6 @@
       "arrests": 3,
       "final_blows": 0,
       "case_value": 149631565.09,
-      "placement": 8
-    },
-    {
-      "character_id": 2120163218,
-      "name": "BLiTzD86",
-      "arrests": 2,
-      "final_blows": 1,
-      "case_value": 375863677.47,
-      "placement": 9
-    },
-    {
-      "character_id": 2116627622,
-      "name": "Phyve Solette",
-      "arrests": 2,
-      "final_blows": 1,
-      "case_value": 241533656.34,
       "placement": 10
     },
     {
@@ -110,24 +110,6 @@
     }
   ],
   "dirtbags": [
-    {
-      "character_id": 2124897583,
-      "name": "Kotemari",
-      "corporation_id": 1000044,
-      "corporation_name": "School of Applied Knowledge",
-      "arrests": 2,
-      "total_value": 585148052.35,
-      "most_expensive_loss": {
-        "killmail_id": 140611475,
-        "time": "2026-12-18T17:06:20Z",
-        "total_value": 585138052.35,
-        "ship_type_id": 33468,
-        "ship_name": "Astero",
-        "system_id": 31000577,
-        "system_name": "J214238"
-      },
-      "placement": 1
-    },
     {
       "character_id": 91755881,
       "name": "Henrik Thiesant",
@@ -144,7 +126,7 @@
         "system_id": 31000281,
         "system_name": "J133128"
       },
-      "placement": 2
+      "placement": 1
     },
     {
       "character_id": 91493211,
@@ -162,7 +144,7 @@
         "system_id": 31000970,
         "system_name": "J114330"
       },
-      "placement": 3
+      "placement": 2
     },
     {
       "character_id": 618192341,
@@ -180,7 +162,7 @@
         "system_id": 31001499,
         "system_name": "J212417"
       },
-      "placement": 4
+      "placement": 3
     },
     {
       "character_id": 95497501,
@@ -198,25 +180,7 @@
         "system_id": 31000404,
         "system_name": "J153627"
       },
-      "placement": 5
-    },
-    {
-      "character_id": 2124786351,
-      "name": "Findlove",
-      "corporation_id": 98841738,
-      "corporation_name": "Wu Dang.",
-      "arrests": 2,
-      "total_value": 54337014.03,
-      "most_expensive_loss": {
-        "killmail_id": 140619173,
-        "time": "2026-12-19T01:47:26Z",
-        "total_value": 54327014.03,
-        "ship_type_id": 11192,
-        "ship_name": "Buzzard",
-        "system_id": 31001300,
-        "system_name": "J170656"
-      },
-      "placement": 6
+      "placement": 4
     },
     {
       "character_id": 2124920554,
@@ -234,25 +198,7 @@
         "system_id": 31000176,
         "system_name": "J152006"
       },
-      "placement": 7
-    },
-    {
-      "character_id": 2121644282,
-      "name": "Valle Patrouette",
-      "corporation_id": 98806836,
-      "corporation_name": "Synthetic Corp.",
-      "arrests": 2,
-      "total_value": 40070425.97,
-      "most_expensive_loss": {
-        "killmail_id": 140610289,
-        "time": "2026-12-18T15:38:53Z",
-        "total_value": 40060425.97,
-        "ship_type_id": 32880,
-        "ship_name": "Venture",
-        "system_id": 31000592,
-        "system_name": "J233129"
-      },
-      "placement": 8
+      "placement": 5
     },
     {
       "character_id": 2124929580,
@@ -270,7 +216,7 @@
         "system_id": 31000463,
         "system_name": "J211915"
       },
-      "placement": 9
+      "placement": 6
     },
     {
       "character_id": 2124928847,
@@ -287,6 +233,60 @@
         "ship_name": "Heron",
         "system_id": 31001013,
         "system_name": "J121628"
+      },
+      "placement": 7
+    },
+    {
+      "character_id": 2124724942,
+      "name": "Gravel Gogiko",
+      "corporation_id": 98844678,
+      "corporation_name": "Gravel Holdings",
+      "arrests": 2,
+      "total_value": 1496903.37,
+      "most_expensive_loss": {
+        "killmail_id": 140663358,
+        "time": "2026-12-20T19:56:47Z",
+        "total_value": 1486903.37,
+        "ship_type_id": 586,
+        "ship_name": "Probe",
+        "system_id": 31000180,
+        "system_name": "J150745"
+      },
+      "placement": 8
+    },
+    {
+      "character_id": 2124709419,
+      "name": "Bill Shepfield",
+      "corporation_id": 1000115,
+      "corporation_name": "University of Caille",
+      "arrests": 2,
+      "total_value": 1001330.05,
+      "most_expensive_loss": {
+        "killmail_id": 140686962,
+        "time": "2026-12-22T02:13:43Z",
+        "total_value": 991330.05,
+        "ship_type_id": 607,
+        "ship_name": "Imicus",
+        "system_id": 31002505,
+        "system_name": "J015092"
+      },
+      "placement": 9
+    },
+    {
+      "character_id": 2123014271,
+      "name": "Korruptus Astaria",
+      "corporation_id": 1000165,
+      "corporation_name": "Hedion University",
+      "arrests": 2,
+      "total_value": 881770.98,
+      "most_expensive_loss": {
+        "killmail_id": 140668722,
+        "time": "2026-12-21T01:57:42Z",
+        "total_value": 871770.98,
+        "ship_type_id": 29248,
+        "ship_name": "Magnate",
+        "system_id": 31001163,
+        "system_name": "J125243"
       },
       "placement": 10
     }
@@ -323,21 +323,6 @@
       "placement": 2
     },
     {
-      "system_id": 31000577,
-      "system_name": "J214238",
-      "arrests": 2,
-      "total_value": 585148052.35,
-      "top_killmail": {
-        "killmail_id": 140611475,
-        "time": "2026-12-18T17:06:20Z",
-        "total_value": 585138052.35,
-        "victim_name": "Kotemari",
-        "ship_type_id": 33468,
-        "ship_name": "Astero"
-      },
-      "placement": 3
-    },
-    {
       "system_id": 31000281,
       "system_name": "J133128",
       "arrests": 2,
@@ -349,6 +334,21 @@
         "victim_name": "Henrik Thiesant",
         "ship_type_id": 77114,
         "ship_name": "Metamorphosis"
+      },
+      "placement": 3
+    },
+    {
+      "system_id": 31000836,
+      "system_name": "J133049",
+      "arrests": 2,
+      "total_value": 201840945.81,
+      "top_killmail": {
+        "killmail_id": 140752005,
+        "time": "2026-12-25T23:15:18Z",
+        "total_value": 101161198.04,
+        "victim_name": "DukeCityNinja",
+        "ship_type_id": 3756,
+        "ship_name": "Gnosis"
       },
       "placement": 4
     },
@@ -369,6 +369,82 @@
     }
   ],
   "arrests": [
+    {
+      "killmail_id": 140752005,
+      "time": "2026-12-25T23:15:18Z",
+      "system_id": 31000836,
+      "system_name": "J133049",
+      "total_value": 101161198.04,
+      "points": 3,
+      "victim": {
+        "character_id": 2124812614,
+        "name": "DukeCityNinja",
+        "corporation_id": 98778050,
+        "corporation_name": "The Unspoken Ones",
+        "ship_type_id": 3756,
+        "ship_name": "Gnosis"
+      },
+      "officers": [
+        {
+          "character_id": 2116627622,
+          "name": "Phyve Solette",
+          "final_blow": true,
+          "damage_done": 5795,
+          "ship_type_id": 24700,
+          "ship_name": "Myrmidon"
+        },
+        {
+          "character_id": 2120163218,
+          "name": "BLiTzD86",
+          "final_blow": false,
+          "damage_done": 6359,
+          "ship_type_id": 85086,
+          "ship_name": "Cenotaph"
+        },
+        {
+          "character_id": 96847792,
+          "name": "Vinnegar Douche",
+          "final_blow": false,
+          "damage_done": 2089,
+          "ship_type_id": 44993,
+          "ship_name": "Pacifier"
+        }
+      ]
+    },
+    {
+      "killmail_id": 140752003,
+      "time": "2026-12-25T23:15:00Z",
+      "system_id": 31000836,
+      "system_name": "J133049",
+      "total_value": 100679747.77,
+      "points": 8,
+      "victim": {
+        "character_id": 2124808599,
+        "name": "Rau1Duke",
+        "corporation_id": 98778050,
+        "corporation_name": "The Unspoken Ones",
+        "ship_type_id": 3756,
+        "ship_name": "Gnosis"
+      },
+      "officers": [
+        {
+          "character_id": 2120163218,
+          "name": "BLiTzD86",
+          "final_blow": true,
+          "damage_done": 12191,
+          "ship_type_id": 85086,
+          "ship_name": "Cenotaph"
+        },
+        {
+          "character_id": 96847792,
+          "name": "Vinnegar Douche",
+          "final_blow": false,
+          "damage_done": 2195,
+          "ship_type_id": 44993,
+          "ship_name": "Pacifier"
+        }
+      ]
+    },
     {
       "killmail_id": 140739760,
       "time": "2026-12-25T06:02:32Z",
@@ -1446,162 +1522,6 @@
           "name": "Muh Mabebu",
           "final_blow": true,
           "damage_done": 986,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140619186,
-      "time": "2026-12-19T01:48:52Z",
-      "system_id": 31001300,
-      "system_name": "J170656",
-      "total_value": 10000.0,
-      "points": 1,
-      "victim": {
-        "character_id": 2124786351,
-        "name": "Findlove",
-        "corporation_id": 98841738,
-        "corporation_name": "Wu Dang.",
-        "ship_type_id": 670,
-        "ship_name": "Capsule"
-      },
-      "officers": [
-        {
-          "character_id": 2120817710,
-          "name": "Muh Mabebu",
-          "final_blow": true,
-          "damage_done": 454,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140619173,
-      "time": "2026-12-19T01:47:26Z",
-      "system_id": 31001300,
-      "system_name": "J170656",
-      "total_value": 54327014.03,
-      "points": 1,
-      "victim": {
-        "character_id": 2124786351,
-        "name": "Findlove",
-        "corporation_id": 98841738,
-        "corporation_name": "Wu Dang.",
-        "ship_type_id": 11192,
-        "ship_name": "Buzzard"
-      },
-      "officers": [
-        {
-          "character_id": 2120817710,
-          "name": "Muh Mabebu",
-          "final_blow": true,
-          "damage_done": 1344,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140611493,
-      "time": "2026-12-18T17:07:01Z",
-      "system_id": 31000577,
-      "system_name": "J214238",
-      "total_value": 10000.0,
-      "points": 1,
-      "victim": {
-        "character_id": 2124897583,
-        "name": "Kotemari",
-        "corporation_id": 1000044,
-        "corporation_name": "School of Applied Knowledge",
-        "ship_type_id": 670,
-        "ship_name": "Capsule"
-      },
-      "officers": [
-        {
-          "character_id": 96847792,
-          "name": "Vinnegar Douche",
-          "final_blow": true,
-          "damage_done": 421,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140611475,
-      "time": "2026-12-18T17:06:20Z",
-      "system_id": 31000577,
-      "system_name": "J214238",
-      "total_value": 585138052.35,
-      "points": 3,
-      "victim": {
-        "character_id": 2124897583,
-        "name": "Kotemari",
-        "corporation_id": 1000044,
-        "corporation_name": "School of Applied Knowledge",
-        "ship_type_id": 33468,
-        "ship_name": "Astero"
-      },
-      "officers": [
-        {
-          "character_id": 96847792,
-          "name": "Vinnegar Douche",
-          "final_blow": true,
-          "damage_done": 4051,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140610304,
-      "time": "2026-12-18T15:39:55Z",
-      "system_id": 31000592,
-      "system_name": "J233129",
-      "total_value": 10000.0,
-      "points": 1,
-      "victim": {
-        "character_id": 2121644282,
-        "name": "Valle Patrouette",
-        "corporation_id": 98806836,
-        "corporation_name": "Synthetic Corp.",
-        "ship_type_id": 670,
-        "ship_name": "Capsule"
-      },
-      "officers": [
-        {
-          "character_id": 96847792,
-          "name": "Vinnegar Douche",
-          "final_blow": true,
-          "damage_done": 455,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140610289,
-      "time": "2026-12-18T15:38:53Z",
-      "system_id": 31000592,
-      "system_name": "J233129",
-      "total_value": 40060425.97,
-      "points": 1,
-      "victim": {
-        "character_id": 2121644282,
-        "name": "Valle Patrouette",
-        "corporation_id": 98806836,
-        "corporation_name": "Synthetic Corp.",
-        "ship_type_id": 32880,
-        "ship_name": "Venture"
-      },
-      "officers": [
-        {
-          "character_id": 96847792,
-          "name": "Vinnegar Douche",
-          "final_blow": true,
-          "damage_done": 1620,
           "ship_type_id": 44993,
           "ship_name": "Pacifier"
         }
