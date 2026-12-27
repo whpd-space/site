@@ -1,9 +1,9 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-26T06:54:22Z",
+  "generated_at": "2026-12-27T06:46:27Z",
   "window": {
-    "start": "2026-12-19T06:54:22Z",
-    "end": "2026-12-26T06:54:22Z",
+    "start": "2026-12-20T06:46:27Z",
+    "end": "2026-12-27T06:46:27Z",
     "seconds": 604800
   },
   "source": {
@@ -14,18 +14,18 @@
     "membership": "zKillboard character stats info"
   },
   "summary": {
-    "arrests": 35,
-    "suspects": 24,
-    "systems_protected": 20,
-    "total_value": 2058281278.86
+    "arrests": 32,
+    "suspects": 21,
+    "systems_protected": 18,
+    "total_value": 1567649342.84
   },
   "rankings": [
     {
       "character_id": 2120817710,
       "name": "Muh Mabebu",
-      "arrests": 23,
-      "final_blows": 18,
-      "case_value": 1431339672.78,
+      "arrests": 20,
+      "final_blows": 15,
+      "case_value": 940707736.76,
       "placement": 1
     },
     {
@@ -111,20 +111,20 @@
   ],
   "dirtbags": [
     {
-      "character_id": 91755881,
-      "name": "Henrik Thiesant",
-      "corporation_id": 98068707,
-      "corporation_name": "Spectres Syndicate",
+      "character_id": 2124482081,
+      "name": "DanchikBruh",
+      "corporation_id": 1000115,
+      "corporation_name": "University of Caille",
       "arrests": 2,
-      "total_value": 418020808.45,
+      "total_value": 164601619.86,
       "most_expensive_loss": {
-        "killmail_id": 140636583,
-        "time": "2026-12-19T19:28:14Z",
-        "total_value": 417985844.46,
-        "ship_type_id": 77114,
-        "ship_name": "Metamorphosis",
-        "system_id": 31000281,
-        "system_name": "J133128"
+        "killmail_id": 140776749,
+        "time": "2026-12-27T04:20:58Z",
+        "total_value": 164591619.86,
+        "ship_type_id": 605,
+        "ship_name": "Heron",
+        "system_id": 31000905,
+        "system_name": "J114048"
       },
       "placement": 1
     },
@@ -183,24 +183,6 @@
       "placement": 4
     },
     {
-      "character_id": 2124920554,
-      "name": "Irina Vasilevna",
-      "corporation_id": 1000169,
-      "corporation_name": "Center for Advanced Studies",
-      "arrests": 2,
-      "total_value": 42494588.75,
-      "most_expensive_loss": {
-        "killmail_id": 140638834,
-        "time": "2026-12-19T20:51:21Z",
-        "total_value": 42475593.65,
-        "ship_type_id": 605,
-        "ship_name": "Heron",
-        "system_id": 31000176,
-        "system_name": "J152006"
-      },
-      "placement": 5
-    },
-    {
       "character_id": 2124929580,
       "name": "DBrodex",
       "corporation_id": 1000045,
@@ -215,6 +197,24 @@
         "ship_name": "Heron",
         "system_id": 31000463,
         "system_name": "J211915"
+      },
+      "placement": 5
+    },
+    {
+      "character_id": 2124935649,
+      "name": "Rackzi",
+      "corporation_id": 98595110,
+      "corporation_name": "Absolute Order",
+      "arrests": 2,
+      "total_value": 3897320.51,
+      "most_expensive_loss": {
+        "killmail_id": 140774435,
+        "time": "2026-12-27T01:51:43Z",
+        "total_value": 3887320.51,
+        "ship_type_id": 605,
+        "ship_name": "Heron",
+        "system_id": 31000272,
+        "system_name": "J163156"
       },
       "placement": 6
     },
@@ -323,21 +323,6 @@
       "placement": 2
     },
     {
-      "system_id": 31000281,
-      "system_name": "J133128",
-      "arrests": 2,
-      "total_value": 418020808.45,
-      "top_killmail": {
-        "killmail_id": 140636583,
-        "time": "2026-12-19T19:28:14Z",
-        "total_value": 417985844.46,
-        "victim_name": "Henrik Thiesant",
-        "ship_type_id": 77114,
-        "ship_name": "Metamorphosis"
-      },
-      "placement": 3
-    },
-    {
       "system_id": 31000836,
       "system_name": "J133049",
       "arrests": 2,
@@ -350,25 +335,170 @@
         "ship_type_id": 3756,
         "ship_name": "Gnosis"
       },
+      "placement": 3
+    },
+    {
+      "system_id": 31000905,
+      "system_name": "J114048",
+      "arrests": 2,
+      "total_value": 164601619.86,
+      "top_killmail": {
+        "killmail_id": 140776749,
+        "time": "2026-12-27T04:20:58Z",
+        "total_value": 164591619.86,
+        "victim_name": "DanchikBruh",
+        "ship_type_id": 605,
+        "ship_name": "Heron"
+      },
       "placement": 4
     },
     {
-      "system_id": 31000527,
-      "system_name": "J114306",
+      "system_id": 31000970,
+      "system_name": "J114330",
       "arrests": 2,
-      "total_value": 175578584.4,
+      "total_value": 141694790.55,
       "top_killmail": {
-        "killmail_id": 140634370,
-        "time": "2026-12-19T17:44:53Z",
-        "total_value": 90189087.56,
-        "victim_name": "Krugga",
-        "ship_type_id": 607,
-        "ship_name": "Imicus"
+        "killmail_id": 140662686,
+        "time": "2026-12-20T19:19:03Z",
+        "total_value": 85340665.73,
+        "victim_name": "Funny Astronaut",
+        "ship_type_id": 670,
+        "ship_name": "Capsule"
       },
       "placement": 5
     }
   ],
   "arrests": [
+    {
+      "killmail_id": 140776762,
+      "time": "2026-12-27T04:21:41Z",
+      "system_id": 31000905,
+      "system_name": "J114048",
+      "total_value": 10000.0,
+      "points": 1,
+      "victim": {
+        "character_id": 2124482081,
+        "name": "DanchikBruh",
+        "corporation_id": 1000115,
+        "corporation_name": "University of Caille",
+        "ship_type_id": 670,
+        "ship_name": "Capsule"
+      },
+      "officers": [
+        {
+          "character_id": 2120817710,
+          "name": "Muh Mabebu",
+          "final_blow": true,
+          "damage_done": 435,
+          "ship_type_id": 44993,
+          "ship_name": "Pacifier"
+        }
+      ]
+    },
+    {
+      "killmail_id": 140776749,
+      "time": "2026-12-27T04:20:58Z",
+      "system_id": 31000905,
+      "system_name": "J114048",
+      "total_value": 164591619.86,
+      "points": 1,
+      "victim": {
+        "character_id": 2124482081,
+        "name": "DanchikBruh",
+        "corporation_id": 1000115,
+        "corporation_name": "University of Caille",
+        "ship_type_id": 605,
+        "ship_name": "Heron"
+      },
+      "officers": [
+        {
+          "character_id": 2120817710,
+          "name": "Muh Mabebu",
+          "final_blow": true,
+          "damage_done": 955,
+          "ship_type_id": 44993,
+          "ship_name": "Pacifier"
+        }
+      ]
+    },
+    {
+      "killmail_id": 140774454,
+      "time": "2026-12-27T01:52:57Z",
+      "system_id": 31000272,
+      "system_name": "J163156",
+      "total_value": 10000.0,
+      "points": 1,
+      "victim": {
+        "character_id": 2124935649,
+        "name": "Rackzi",
+        "corporation_id": 98595110,
+        "corporation_name": "Absolute Order",
+        "ship_type_id": 670,
+        "ship_name": "Capsule"
+      },
+      "officers": [
+        {
+          "character_id": 2120817710,
+          "name": "Muh Mabebu",
+          "final_blow": true,
+          "damage_done": 418,
+          "ship_type_id": 44993,
+          "ship_name": "Pacifier"
+        }
+      ]
+    },
+    {
+      "killmail_id": 140774435,
+      "time": "2026-12-27T01:51:43Z",
+      "system_id": 31000272,
+      "system_name": "J163156",
+      "total_value": 3887320.51,
+      "points": 1,
+      "victim": {
+        "character_id": 2124935649,
+        "name": "Rackzi",
+        "corporation_id": 98595110,
+        "corporation_name": "Absolute Order",
+        "ship_type_id": 605,
+        "ship_name": "Heron"
+      },
+      "officers": [
+        {
+          "character_id": 2120817710,
+          "name": "Muh Mabebu",
+          "final_blow": true,
+          "damage_done": 850,
+          "ship_type_id": 44993,
+          "ship_name": "Pacifier"
+        }
+      ]
+    },
+    {
+      "killmail_id": 140766247,
+      "time": "2026-12-26T18:01:38Z",
+      "system_id": 31000815,
+      "system_name": "J140722",
+      "total_value": 106037315.21,
+      "points": 1,
+      "victim": {
+        "character_id": 2121884468,
+        "name": "Aramir70-Amarrians",
+        "corporation_id": 98642731,
+        "corporation_name": "Felidae Fleet",
+        "ship_type_id": 11172,
+        "ship_name": "Helios"
+      },
+      "officers": [
+        {
+          "character_id": 2120817710,
+          "name": "Muh Mabebu",
+          "final_blow": true,
+          "damage_done": 2027,
+          "ship_type_id": 44993,
+          "ship_name": "Pacifier"
+        }
+      ]
+    },
     {
       "killmail_id": 140752005,
       "time": "2026-12-25T23:15:18Z",
@@ -1316,214 +1446,6 @@
           "damage_done": 235,
           "ship_type_id": 17841,
           "ship_name": "Federation Navy Comet"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140641969,
-      "time": "2026-12-19T23:15:59Z",
-      "system_id": 31000778,
-      "system_name": "J153003",
-      "total_value": 113417805.86,
-      "points": 1,
-      "victim": {
-        "character_id": 2120717694,
-        "name": "Maku the II",
-        "corporation_id": 98767246,
-        "corporation_name": "Highguard Corporation",
-        "ship_type_id": 11192,
-        "ship_name": "Buzzard"
-      },
-      "officers": [
-        {
-          "character_id": 2120817710,
-          "name": "Muh Mabebu",
-          "final_blow": true,
-          "damage_done": 1464,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140638838,
-      "time": "2026-12-19T20:51:27Z",
-      "system_id": 31000176,
-      "system_name": "J152006",
-      "total_value": 18995.1,
-      "points": 1,
-      "victim": {
-        "character_id": 2124920554,
-        "name": "Irina Vasilevna",
-        "corporation_id": 1000169,
-        "corporation_name": "Center for Advanced Studies",
-        "ship_type_id": 670,
-        "ship_name": "Capsule"
-      },
-      "officers": [
-        {
-          "character_id": 2120817710,
-          "name": "Muh Mabebu",
-          "final_blow": true,
-          "damage_done": 424,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140638834,
-      "time": "2026-12-19T20:51:21Z",
-      "system_id": 31000176,
-      "system_name": "J152006",
-      "total_value": 42475593.65,
-      "points": 1,
-      "victim": {
-        "character_id": 2124920554,
-        "name": "Irina Vasilevna",
-        "corporation_id": 1000169,
-        "corporation_name": "Center for Advanced Studies",
-        "ship_type_id": 605,
-        "ship_name": "Heron"
-      },
-      "officers": [
-        {
-          "character_id": 2120817710,
-          "name": "Muh Mabebu",
-          "final_blow": true,
-          "damage_done": 890,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140636588,
-      "time": "2026-12-19T19:28:24Z",
-      "system_id": 31000281,
-      "system_name": "J133128",
-      "total_value": 34963.99,
-      "points": 1,
-      "victim": {
-        "character_id": 91755881,
-        "name": "Henrik Thiesant",
-        "corporation_id": 98068707,
-        "corporation_name": "Spectres Syndicate",
-        "ship_type_id": 670,
-        "ship_name": "Capsule"
-      },
-      "officers": [
-        {
-          "character_id": 2120817710,
-          "name": "Muh Mabebu",
-          "final_blow": true,
-          "damage_done": 461,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140636583,
-      "time": "2026-12-19T19:28:14Z",
-      "system_id": 31000281,
-      "system_name": "J133128",
-      "total_value": 417985844.46,
-      "points": 6,
-      "victim": {
-        "character_id": 91755881,
-        "name": "Henrik Thiesant",
-        "corporation_id": 98068707,
-        "corporation_name": "Spectres Syndicate",
-        "ship_type_id": 77114,
-        "ship_name": "Metamorphosis"
-      },
-      "officers": [
-        {
-          "character_id": 2120817710,
-          "name": "Muh Mabebu",
-          "final_blow": true,
-          "damage_done": 1417,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140634910,
-      "time": "2026-12-19T18:15:21Z",
-      "system_id": 31000527,
-      "system_name": "J114306",
-      "total_value": 85389496.84,
-      "points": 1,
-      "victim": {
-        "character_id": 1010164896,
-        "name": "herrfeuer",
-        "corporation_id": 307645260,
-        "corporation_name": "Seda Krupp",
-        "ship_type_id": 11192,
-        "ship_name": "Buzzard"
-      },
-      "officers": [
-        {
-          "character_id": 2120817710,
-          "name": "Muh Mabebu",
-          "final_blow": true,
-          "damage_done": 1459,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140634370,
-      "time": "2026-12-19T17:44:53Z",
-      "system_id": 31000527,
-      "system_name": "J114306",
-      "total_value": 90189087.56,
-      "points": 1,
-      "victim": {
-        "character_id": 2124871976,
-        "name": "Krugga",
-        "corporation_id": 98651213,
-        "corporation_name": "PulaLeeroy Br",
-        "ship_type_id": 607,
-        "ship_name": "Imicus"
-      },
-      "officers": [
-        {
-          "character_id": 2120817710,
-          "name": "Muh Mabebu",
-          "final_blow": true,
-          "damage_done": 924,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140633082,
-      "time": "2026-12-19T16:38:54Z",
-      "system_id": 31000497,
-      "system_name": "J120619",
-      "total_value": 15656404.14,
-      "points": 1,
-      "victim": {
-        "character_id": 2118028193,
-        "name": "selllo01",
-        "corporation_id": 98642573,
-        "corporation_name": "AVCI KONSEYI",
-        "ship_type_id": 605,
-        "ship_name": "Heron"
-      },
-      "officers": [
-        {
-          "character_id": 2120817710,
-          "name": "Muh Mabebu",
-          "final_blow": true,
-          "damage_done": 986,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
         }
       ]
     }
