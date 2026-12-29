@@ -1,9 +1,9 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-28T07:38:18Z",
+  "generated_at": "2026-12-29T07:50:27Z",
   "window": {
-    "start": "2026-12-21T07:38:18Z",
-    "end": "2026-12-28T07:38:18Z",
+    "start": "2026-12-22T07:50:27Z",
+    "end": "2026-12-29T07:50:27Z",
     "seconds": 604800
   },
   "source": {
@@ -14,18 +14,18 @@
     "membership": "zKillboard character stats info"
   },
   "summary": {
-    "arrests": 32,
-    "suspects": 19,
-    "systems_protected": 13,
-    "total_value": 1827459519.3
+    "arrests": 31,
+    "suspects": 18,
+    "systems_protected": 12,
+    "total_value": 1774303460.8
   },
   "rankings": [
     {
       "character_id": 2120817710,
       "name": "Muh Mabebu",
-      "arrests": 16,
-      "final_blows": 13,
-      "case_value": 1142339603.57,
+      "arrests": 13,
+      "final_blows": 10,
+      "case_value": 1069817299.71,
       "placement": 1
     },
     {
@@ -39,9 +39,9 @@
     {
       "character_id": 96847792,
       "name": "Vinnegar Douche",
-      "arrests": 6,
-      "final_blows": 2,
-      "case_value": 717305435.06,
+      "arrests": 8,
+      "final_blows": 4,
+      "case_value": 736671680.42,
       "placement": 3
     },
     {
@@ -201,6 +201,24 @@
       "placement": 5
     },
     {
+      "character_id": 2124929322,
+      "name": "misoginistka piratka",
+      "corporation_id": 98851731,
+      "corporation_name": "lampadka piratka Corporation",
+      "arrests": 2,
+      "total_value": 19366245.36,
+      "most_expensive_loss": {
+        "killmail_id": 140808623,
+        "time": "2026-12-28T17:29:46Z",
+        "total_value": 19356245.36,
+        "ship_type_id": 605,
+        "ship_name": "Heron",
+        "system_id": 31000555,
+        "system_name": "J145211"
+      },
+      "placement": 6
+    },
+    {
       "character_id": 2124863391,
       "name": "Markesman",
       "corporation_id": 98851125,
@@ -216,7 +234,7 @@
         "system_id": 31000467,
         "system_name": "J130222"
       },
-      "placement": 6
+      "placement": 7
     },
     {
       "character_id": 2124935649,
@@ -234,7 +252,7 @@
         "system_id": 31000272,
         "system_name": "J163156"
       },
-      "placement": 7
+      "placement": 8
     },
     {
       "character_id": 2124928847,
@@ -252,7 +270,7 @@
         "system_id": 31001013,
         "system_name": "J121628"
       },
-      "placement": 8
+      "placement": 9
     },
     {
       "character_id": 2122077933,
@@ -269,24 +287,6 @@
         "ship_name": "Heron",
         "system_id": 31000614,
         "system_name": "J164816"
-      },
-      "placement": 9
-    },
-    {
-      "character_id": 2124709419,
-      "name": "Bill Shepfield",
-      "corporation_id": 1000115,
-      "corporation_name": "University of Caille",
-      "arrests": 2,
-      "total_value": 1001330.05,
-      "most_expensive_loss": {
-        "killmail_id": 140686962,
-        "time": "2026-12-22T02:13:43Z",
-        "total_value": 991330.05,
-        "ship_type_id": 607,
-        "ship_name": "Imicus",
-        "system_id": 31002505,
-        "system_name": "J015092"
       },
       "placement": 10
     }
@@ -369,6 +369,58 @@
     }
   ],
   "arrests": [
+    {
+      "killmail_id": 140808635,
+      "time": "2026-12-28T17:30:59Z",
+      "system_id": 31000555,
+      "system_name": "J145211",
+      "total_value": 10000.0,
+      "points": 1,
+      "victim": {
+        "character_id": 2124929322,
+        "name": "misoginistka piratka",
+        "corporation_id": 98851731,
+        "corporation_name": "lampadka piratka Corporation",
+        "ship_type_id": 670,
+        "ship_name": "Capsule"
+      },
+      "officers": [
+        {
+          "character_id": 96847792,
+          "name": "Vinnegar Douche",
+          "final_blow": true,
+          "damage_done": 424,
+          "ship_type_id": 44993,
+          "ship_name": "Pacifier"
+        }
+      ]
+    },
+    {
+      "killmail_id": 140808623,
+      "time": "2026-12-28T17:29:46Z",
+      "system_id": 31000555,
+      "system_name": "J145211",
+      "total_value": 19356245.36,
+      "points": 6,
+      "victim": {
+        "character_id": 2124929322,
+        "name": "misoginistka piratka",
+        "corporation_id": 98851731,
+        "corporation_name": "lampadka piratka Corporation",
+        "ship_type_id": 605,
+        "ship_name": "Heron"
+      },
+      "officers": [
+        {
+          "character_id": 96847792,
+          "name": "Vinnegar Douche",
+          "final_blow": true,
+          "damage_done": 1214,
+          "ship_type_id": 44993,
+          "ship_name": "Pacifier"
+        }
+      ]
+    },
     {
       "killmail_id": 140796758,
       "time": "2026-12-28T01:00:37Z",
@@ -1374,84 +1426,6 @@
           "name": "Muh Mabebu",
           "final_blow": false,
           "damage_done": 2073,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140687547,
-      "time": "2026-12-22T02:58:24Z",
-      "system_id": 31001198,
-      "system_name": "J104626",
-      "total_value": 71520973.81,
-      "points": 6,
-      "victim": {
-        "character_id": 2124157496,
-        "name": "Orloker Endur Malukker",
-        "corporation_id": 98681463,
-        "corporation_name": "Chroma Corp",
-        "ship_type_id": 16242,
-        "ship_name": "Thrasher"
-      },
-      "officers": [
-        {
-          "character_id": 2120817710,
-          "name": "Muh Mabebu",
-          "final_blow": true,
-          "damage_done": 2433,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140686976,
-      "time": "2026-12-22T02:14:48Z",
-      "system_id": 31002505,
-      "system_name": "J015092",
-      "total_value": 10000.0,
-      "points": 1,
-      "victim": {
-        "character_id": 2124709419,
-        "name": "Bill Shepfield",
-        "corporation_id": 1000115,
-        "corporation_name": "University of Caille",
-        "ship_type_id": 670,
-        "ship_name": "Capsule"
-      },
-      "officers": [
-        {
-          "character_id": 2120817710,
-          "name": "Muh Mabebu",
-          "final_blow": true,
-          "damage_done": 432,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140686962,
-      "time": "2026-12-22T02:13:43Z",
-      "system_id": 31002505,
-      "system_name": "J015092",
-      "total_value": 991330.05,
-      "points": 1,
-      "victim": {
-        "character_id": 2124709419,
-        "name": "Bill Shepfield",
-        "corporation_id": 1000115,
-        "corporation_name": "University of Caille",
-        "ship_type_id": 607,
-        "ship_name": "Imicus"
-      },
-      "officers": [
-        {
-          "character_id": 2120817710,
-          "name": "Muh Mabebu",
-          "final_blow": true,
-          "damage_done": 1024,
           "ship_type_id": 44993,
           "ship_name": "Pacifier"
         }
