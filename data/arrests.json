@@ -1,9 +1,9 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-30T07:31:21Z",
+  "generated_at": "2026-12-31T07:36:10Z",
   "window": {
-    "start": "2026-12-23T07:31:21Z",
-    "end": "2026-12-30T07:31:21Z",
+    "start": "2026-12-24T07:36:10Z",
+    "end": "2026-12-31T07:36:10Z",
     "seconds": 604800
   },
   "source": {
