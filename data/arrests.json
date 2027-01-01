@@ -1,9 +1,9 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-31T07:36:10Z",
+  "generated_at": "2027-01-01T07:48:35Z",
   "window": {
-    "start": "2026-12-24T07:36:10Z",
-    "end": "2026-12-31T07:36:10Z",
+    "start": "2026-12-25T07:48:35Z",
+    "end": "2027-01-01T07:48:35Z",
     "seconds": 604800
   },
   "source": {
@@ -14,18 +14,18 @@
     "membership": "zKillboard character stats info"
   },
   "summary": {
-    "arrests": 31,
-    "suspects": 18,
-    "systems_protected": 13,
-    "total_value": 1702128872.48
+    "arrests": 28,
+    "suspects": 16,
+    "systems_protected": 11,
+    "total_value": 1694452760.73
   },
   "rankings": [
     {
       "character_id": 2120817710,
       "name": "Muh Mabebu",
-      "arrests": 13,
-      "final_blows": 12,
-      "case_value": 997642711.39,
+      "arrests": 12,
+      "final_blows": 11,
+      "case_value": 992781996.23,
       "placement": 1
     },
     {
@@ -39,9 +39,9 @@
     {
       "character_id": 96847792,
       "name": "Vinnegar Douche",
-      "arrests": 8,
-      "final_blows": 4,
-      "case_value": 736671680.42,
+      "arrests": 6,
+      "final_blows": 2,
+      "case_value": 733856283.83,
       "placement": 3
     },
     {
@@ -247,24 +247,6 @@
       "placement": 8
     },
     {
-      "character_id": 2124928847,
-      "name": "00BuTiK00",
-      "corporation_id": 1000169,
-      "corporation_name": "Center for Advanced Studies",
-      "arrests": 2,
-      "total_value": 2815396.59,
-      "most_expensive_loss": {
-        "killmail_id": 140734810,
-        "time": "2026-12-24T21:27:15Z",
-        "total_value": 2771289.02,
-        "ship_type_id": 605,
-        "ship_name": "Heron",
-        "system_id": 31001013,
-        "system_name": "J121628"
-      },
-      "placement": 9
-    },
-    {
       "character_id": 2122077933,
       "name": "ZouZouu",
       "corporation_id": 1000167,
@@ -277,6 +259,24 @@
         "total_value": 1165694.73,
         "ship_type_id": 605,
         "ship_name": "Heron",
+        "system_id": 31000614,
+        "system_name": "J164816"
+      },
+      "placement": 9
+    },
+    {
+      "character_id": 2116635890,
+      "name": "Roman Abramovich89",
+      "corporation_id": 866918391,
+      "corporation_name": "X-Zest Voyage",
+      "arrests": 1,
+      "total_value": 313603135.1,
+      "most_expensive_loss": {
+        "killmail_id": 140790128,
+        "time": "2026-12-27T18:38:31Z",
+        "total_value": 313603135.1,
+        "ship_type_id": 12017,
+        "ship_name": "Devoter",
         "system_id": 31000614,
         "system_name": "J164816"
       },
@@ -1292,84 +1292,6 @@
           "name": "Vinnegar Douche",
           "final_blow": false,
           "damage_done": 2195,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140739760,
-      "time": "2026-12-25T06:02:32Z",
-      "system_id": 31001299,
-      "system_name": "J132226",
-      "total_value": 4860715.16,
-      "points": 1,
-      "victim": {
-        "character_id": 1121322133,
-        "name": "3AM DUPEKTOPA",
-        "corporation_id": 1000049,
-        "corporation_name": "Brutor Tribe",
-        "ship_type_id": 605,
-        "ship_name": "Heron"
-      },
-      "officers": [
-        {
-          "character_id": 2120817710,
-          "name": "Muh Mabebu",
-          "final_blow": true,
-          "damage_done": 937,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140734817,
-      "time": "2026-12-24T21:27:26Z",
-      "system_id": 31001013,
-      "system_name": "J121628",
-      "total_value": 44107.57,
-      "points": 1,
-      "victim": {
-        "character_id": 2124928847,
-        "name": "00BuTiK00",
-        "corporation_id": 1000169,
-        "corporation_name": "Center for Advanced Studies",
-        "ship_type_id": 670,
-        "ship_name": "Capsule"
-      },
-      "officers": [
-        {
-          "character_id": 96847792,
-          "name": "Vinnegar Douche",
-          "final_blow": true,
-          "damage_done": 418,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140734810,
-      "time": "2026-12-24T21:27:15Z",
-      "system_id": 31001013,
-      "system_name": "J121628",
-      "total_value": 2771289.02,
-      "points": 1,
-      "victim": {
-        "character_id": 2124928847,
-        "name": "00BuTiK00",
-        "corporation_id": 1000169,
-        "corporation_name": "Center for Advanced Studies",
-        "ship_type_id": 605,
-        "ship_name": "Heron"
-      },
-      "officers": [
-        {
-          "character_id": 96847792,
-          "name": "Vinnegar Douche",
-          "final_blow": true,
-          "damage_done": 1373,
           "ship_type_id": 44993,
           "ship_name": "Pacifier"
         }
