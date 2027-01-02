@@ -1,9 +1,9 @@
 {
   "schema_version": 4,
-  "generated_at": "2027-01-01T07:48:35Z",
+  "generated_at": "2027-01-02T07:25:09Z",
   "window": {
-    "start": "2026-12-25T07:48:35Z",
-    "end": "2027-01-01T07:48:35Z",
+    "start": "2026-12-26T07:25:09Z",
+    "end": "2027-01-02T07:25:09Z",
     "seconds": 604800
   },
   "source": {
@@ -14,35 +14,27 @@
     "membership": "zKillboard character stats info"
   },
   "summary": {
-    "arrests": 28,
-    "suspects": 16,
-    "systems_protected": 11,
-    "total_value": 1694452760.73
+    "arrests": 39,
+    "suspects": 20,
+    "systems_protected": 12,
+    "total_value": 1689556442.82
   },
   "rankings": [
     {
-      "character_id": 2120817710,
-      "name": "Muh Mabebu",
-      "arrests": 12,
-      "final_blows": 11,
-      "case_value": 992781996.23,
+      "character_id": 204180361,
+      "name": "Raythor Venthian",
+      "arrests": 23,
+      "final_blows": 19,
+      "case_value": 966634776.11,
       "placement": 1
     },
     {
-      "character_id": 204180361,
-      "name": "Raythor Venthian",
-      "arrests": 12,
-      "final_blows": 8,
-      "case_value": 795212403.16,
+      "character_id": 2120817710,
+      "name": "Muh Mabebu",
+      "arrests": 14,
+      "final_blows": 13,
+      "case_value": 1018304251.18,
       "placement": 2
-    },
-    {
-      "character_id": 96847792,
-      "name": "Vinnegar Douche",
-      "arrests": 6,
-      "final_blows": 2,
-      "case_value": 733856283.83,
-      "placement": 3
     },
     {
       "character_id": 2118986142,
@@ -50,6 +42,14 @@
       "arrests": 5,
       "final_blows": 0,
       "case_value": 597620203.22,
+      "placement": 3
+    },
+    {
+      "character_id": 96847792,
+      "name": "Vinnegar Douche",
+      "arrests": 4,
+      "final_blows": 2,
+      "case_value": 532015338.02,
       "placement": 4
     },
     {
@@ -83,22 +83,6 @@
       "final_blows": 0,
       "case_value": 513824787.39,
       "placement": 8
-    },
-    {
-      "character_id": 2120163218,
-      "name": "BLiTzD86",
-      "arrests": 2,
-      "final_blows": 1,
-      "case_value": 201840945.81,
-      "placement": 9
-    },
-    {
-      "character_id": 2116627622,
-      "name": "Phyve Solette",
-      "arrests": 1,
-      "final_blows": 1,
-      "case_value": 101161198.04,
-      "placement": 10
     }
   ],
   "dirtbags": [
@@ -121,6 +105,24 @@
       "placement": 1
     },
     {
+      "character_id": 1762089944,
+      "name": "LordChakal",
+      "corporation_id": 98777018,
+      "corporation_name": "Cannibal Crazy Capybaras",
+      "arrests": 3,
+      "total_value": 4939335.61,
+      "most_expensive_loss": {
+        "killmail_id": 140879841,
+        "time": "2027-01-01T15:56:07Z",
+        "total_value": 2564277.52,
+        "ship_type_id": 32880,
+        "ship_name": "Venture",
+        "system_id": 31000942,
+        "system_name": "J134102"
+      },
+      "placement": 2
+    },
+    {
       "character_id": 2120029008,
       "name": "Tiger Kam",
       "corporation_id": 98650757,
@@ -136,7 +138,7 @@
         "system_id": 31000365,
         "system_name": "J133210"
       },
-      "placement": 2
+      "placement": 3
     },
     {
       "character_id": 2124482081,
@@ -154,7 +156,25 @@
         "system_id": 31000905,
         "system_name": "J114048"
       },
-      "placement": 3
+      "placement": 4
+    },
+    {
+      "character_id": 2124831778,
+      "name": "Rhetta Jane",
+      "corporation_id": 1000169,
+      "corporation_name": "Center for Advanced Studies",
+      "arrests": 2,
+      "total_value": 102468969.87,
+      "most_expensive_loss": {
+        "killmail_id": 140889593,
+        "time": "2027-01-01T23:27:52Z",
+        "total_value": 91207166.66,
+        "ship_type_id": 670,
+        "ship_name": "Capsule",
+        "system_id": 31000942,
+        "system_name": "J134102"
+      },
+      "placement": 5
     },
     {
       "character_id": 93032825,
@@ -172,7 +192,7 @@
         "system_id": 31001175,
         "system_name": "J121603"
       },
-      "placement": 4
+      "placement": 6
     },
     {
       "character_id": 2120238079,
@@ -190,7 +210,43 @@
         "system_id": 31000614,
         "system_name": "J164816"
       },
-      "placement": 5
+      "placement": 7
+    },
+    {
+      "character_id": 1135621714,
+      "name": "Lord Zappis",
+      "corporation_id": 98694483,
+      "corporation_name": "Cockroaches of the Syndicate",
+      "arrests": 2,
+      "total_value": 50433219.65,
+      "most_expensive_loss": {
+        "killmail_id": 140883673,
+        "time": "2027-01-01T19:22:18Z",
+        "total_value": 31503253.22,
+        "ship_type_id": 72907,
+        "ship_name": "Magnate Navy Issue",
+        "system_id": 31000942,
+        "system_name": "J134102"
+      },
+      "placement": 8
+    },
+    {
+      "character_id": 2122317350,
+      "name": "Lukradika",
+      "corporation_id": 1000115,
+      "corporation_name": "University of Caille",
+      "arrests": 2,
+      "total_value": 25522254.95,
+      "most_expensive_loss": {
+        "killmail_id": 140893691,
+        "time": "2027-01-02T04:08:08Z",
+        "total_value": 25478455.78,
+        "ship_type_id": 607,
+        "ship_name": "Imicus",
+        "system_id": 31000486,
+        "system_name": "J113108"
+      },
+      "placement": 9
     },
     {
       "character_id": 2124929322,
@@ -208,82 +264,25 @@
         "system_id": 31000555,
         "system_name": "J145211"
       },
-      "placement": 6
-    },
-    {
-      "character_id": 2124863391,
-      "name": "Markesman",
-      "corporation_id": 98851125,
-      "corporation_name": "TRI-TETRA-PI",
-      "arrests": 2,
-      "total_value": 18110778.83,
-      "most_expensive_loss": {
-        "killmail_id": 140795105,
-        "time": "2026-12-27T22:51:47Z",
-        "total_value": 18100778.83,
-        "ship_type_id": 605,
-        "ship_name": "Heron",
-        "system_id": 31000467,
-        "system_name": "J130222"
-      },
-      "placement": 7
-    },
-    {
-      "character_id": 2124935649,
-      "name": "Rackzi",
-      "corporation_id": 98595110,
-      "corporation_name": "Absolute Order",
-      "arrests": 2,
-      "total_value": 3897320.51,
-      "most_expensive_loss": {
-        "killmail_id": 140774435,
-        "time": "2026-12-27T01:51:43Z",
-        "total_value": 3887320.51,
-        "ship_type_id": 605,
-        "ship_name": "Heron",
-        "system_id": 31000272,
-        "system_name": "J163156"
-      },
-      "placement": 8
-    },
-    {
-      "character_id": 2122077933,
-      "name": "ZouZouu",
-      "corporation_id": 1000167,
-      "corporation_name": "State War Academy",
-      "arrests": 2,
-      "total_value": 1175694.73,
-      "most_expensive_loss": {
-        "killmail_id": 140790706,
-        "time": "2026-12-27T19:11:57Z",
-        "total_value": 1165694.73,
-        "ship_type_id": 605,
-        "ship_name": "Heron",
-        "system_id": 31000614,
-        "system_name": "J164816"
-      },
-      "placement": 9
-    },
-    {
-      "character_id": 2116635890,
-      "name": "Roman Abramovich89",
-      "corporation_id": 866918391,
-      "corporation_name": "X-Zest Voyage",
-      "arrests": 1,
-      "total_value": 313603135.1,
-      "most_expensive_loss": {
-        "killmail_id": 140790128,
-        "time": "2026-12-27T18:38:31Z",
-        "total_value": 313603135.1,
-        "ship_type_id": 12017,
-        "ship_name": "Devoter",
-        "system_id": 31000614,
-        "system_name": "J164816"
-      },
       "placement": 10
     }
   ],
   "hotspots": [
+    {
+      "system_id": 31000942,
+      "system_name": "J134102",
+      "arrests": 11,
+      "total_value": 171422372.95,
+      "top_killmail": {
+        "killmail_id": 140889593,
+        "time": "2027-01-01T23:27:52Z",
+        "total_value": 91207166.66,
+        "victim_name": "Rhetta Jane",
+        "ship_type_id": 670,
+        "ship_name": "Capsule"
+      },
+      "placement": 1
+    },
     {
       "system_id": 31000467,
       "system_name": "J130222",
@@ -297,7 +296,7 @@
         "ship_type_id": 89647,
         "ship_name": "Pioneer Consortium Issue"
       },
-      "placement": 1
+      "placement": 2
     },
     {
       "system_id": 31000614,
@@ -311,21 +310,6 @@
         "victim_name": "Roman Abramovich89",
         "ship_type_id": 12017,
         "ship_name": "Devoter"
-      },
-      "placement": 2
-    },
-    {
-      "system_id": 31000836,
-      "system_name": "J133049",
-      "arrests": 2,
-      "total_value": 201840945.81,
-      "top_killmail": {
-        "killmail_id": 140752005,
-        "time": "2026-12-25T23:15:18Z",
-        "total_value": 101161198.04,
-        "victim_name": "DukeCityNinja",
-        "ship_type_id": 3756,
-        "ship_name": "Gnosis"
       },
       "placement": 3
     },
@@ -361,6 +345,344 @@
     }
   ],
   "arrests": [
+    {
+      "killmail_id": 140893701,
+      "time": "2027-01-02T04:08:25Z",
+      "system_id": 31000486,
+      "system_name": "J113108",
+      "total_value": 43799.17,
+      "points": 1,
+      "victim": {
+        "character_id": 2122317350,
+        "name": "Lukradika",
+        "corporation_id": 1000115,
+        "corporation_name": "University of Caille",
+        "ship_type_id": 670,
+        "ship_name": "Capsule"
+      },
+      "officers": [
+        {
+          "character_id": 2120817710,
+          "name": "Muh Mabebu",
+          "final_blow": true,
+          "damage_done": 451,
+          "ship_type_id": 44993,
+          "ship_name": "Pacifier"
+        }
+      ]
+    },
+    {
+      "killmail_id": 140893691,
+      "time": "2027-01-02T04:08:08Z",
+      "system_id": 31000486,
+      "system_name": "J113108",
+      "total_value": 25478455.78,
+      "points": 1,
+      "victim": {
+        "character_id": 2122317350,
+        "name": "Lukradika",
+        "corporation_id": 1000115,
+        "corporation_name": "University of Caille",
+        "ship_type_id": 607,
+        "ship_name": "Imicus"
+      },
+      "officers": [
+        {
+          "character_id": 2120817710,
+          "name": "Muh Mabebu",
+          "final_blow": true,
+          "damage_done": 986,
+          "ship_type_id": 44993,
+          "ship_name": "Pacifier"
+        }
+      ]
+    },
+    {
+      "killmail_id": 140889593,
+      "time": "2027-01-01T23:27:52Z",
+      "system_id": 31000942,
+      "system_name": "J134102",
+      "total_value": 91207166.66,
+      "points": 1,
+      "victim": {
+        "character_id": 2124831778,
+        "name": "Rhetta Jane",
+        "corporation_id": 1000169,
+        "corporation_name": "Center for Advanced Studies",
+        "ship_type_id": 670,
+        "ship_name": "Capsule"
+      },
+      "officers": [
+        {
+          "character_id": 204180361,
+          "name": "Raythor Venthian",
+          "final_blow": true,
+          "damage_done": 450,
+          "ship_type_id": 85087,
+          "ship_name": "Tholos"
+        }
+      ]
+    },
+    {
+      "killmail_id": 140889588,
+      "time": "2027-01-01T23:27:37Z",
+      "system_id": 31000942,
+      "system_name": "J134102",
+      "total_value": 11261803.21,
+      "points": 1,
+      "victim": {
+        "character_id": 2124831778,
+        "name": "Rhetta Jane",
+        "corporation_id": 1000169,
+        "corporation_name": "Center for Advanced Studies",
+        "ship_type_id": 605,
+        "ship_name": "Heron"
+      },
+      "officers": [
+        {
+          "character_id": 204180361,
+          "name": "Raythor Venthian",
+          "final_blow": true,
+          "damage_done": 930,
+          "ship_type_id": 85087,
+          "ship_name": "Tholos"
+        }
+      ]
+    },
+    {
+      "killmail_id": 140883680,
+      "time": "2027-01-01T19:22:31Z",
+      "system_id": 31000942,
+      "system_name": "J134102",
+      "total_value": 18929966.43,
+      "points": 1,
+      "victim": {
+        "character_id": 1135621714,
+        "name": "Lord Zappis",
+        "corporation_id": 98694483,
+        "corporation_name": "Cockroaches of the Syndicate",
+        "ship_type_id": 33328,
+        "ship_name": "Capsule - Genolution 'Auroral' 197-variant"
+      },
+      "officers": [
+        {
+          "character_id": 204180361,
+          "name": "Raythor Venthian",
+          "final_blow": true,
+          "damage_done": 461,
+          "ship_type_id": 85087,
+          "ship_name": "Tholos"
+        }
+      ]
+    },
+    {
+      "killmail_id": 140883673,
+      "time": "2027-01-01T19:22:18Z",
+      "system_id": 31000942,
+      "system_name": "J134102",
+      "total_value": 31503253.22,
+      "points": 15,
+      "victim": {
+        "character_id": 1135621714,
+        "name": "Lord Zappis",
+        "corporation_id": 98694483,
+        "corporation_name": "Cockroaches of the Syndicate",
+        "ship_type_id": 72907,
+        "ship_name": "Magnate Navy Issue"
+      },
+      "officers": [
+        {
+          "character_id": 204180361,
+          "name": "Raythor Venthian",
+          "final_blow": true,
+          "damage_done": 4954,
+          "ship_type_id": 85087,
+          "ship_name": "Tholos"
+        }
+      ]
+    },
+    {
+      "killmail_id": 140881430,
+      "time": "2027-01-01T17:23:12Z",
+      "system_id": 31000942,
+      "system_name": "J134102",
+      "total_value": 10000.0,
+      "points": 1,
+      "victim": {
+        "character_id": 2117252802,
+        "name": "Headachy",
+        "corporation_id": 98698983,
+        "corporation_name": "Scan Stakan",
+        "ship_type_id": 670,
+        "ship_name": "Capsule"
+      },
+      "officers": [
+        {
+          "character_id": 204180361,
+          "name": "Raythor Venthian",
+          "final_blow": true,
+          "damage_done": 427,
+          "ship_type_id": 85087,
+          "ship_name": "Tholos"
+        }
+      ]
+    },
+    {
+      "killmail_id": 140881406,
+      "time": "2027-01-01T17:21:56Z",
+      "system_id": 31000942,
+      "system_name": "J134102",
+      "total_value": 1072150.38,
+      "points": 1,
+      "victim": {
+        "character_id": 2117252802,
+        "name": "Headachy",
+        "corporation_id": 98698983,
+        "corporation_name": "Scan Stakan",
+        "ship_type_id": 605,
+        "ship_name": "Heron"
+      },
+      "officers": [
+        {
+          "character_id": 204180361,
+          "name": "Raythor Venthian",
+          "final_blow": true,
+          "damage_done": 906,
+          "ship_type_id": 85087,
+          "ship_name": "Tholos"
+        }
+      ]
+    },
+    {
+      "killmail_id": 140879841,
+      "time": "2027-01-01T15:56:07Z",
+      "system_id": 31000942,
+      "system_name": "J134102",
+      "total_value": 2564277.52,
+      "points": 1,
+      "victim": {
+        "character_id": 1762089944,
+        "name": "LordChakal",
+        "corporation_id": 98777018,
+        "corporation_name": "Cannibal Crazy Capybaras",
+        "ship_type_id": 32880,
+        "ship_name": "Venture"
+      },
+      "officers": [
+        {
+          "character_id": 204180361,
+          "name": "Raythor Venthian",
+          "final_blow": true,
+          "damage_done": 645,
+          "ship_type_id": 85087,
+          "ship_name": "Tholos"
+        }
+      ]
+    },
+    {
+      "killmail_id": 140879754,
+      "time": "2027-01-01T15:51:11Z",
+      "system_id": 31000942,
+      "system_name": "J134102",
+      "total_value": 10000.0,
+      "points": 1,
+      "victim": {
+        "character_id": 2124884470,
+        "name": "Alekkc",
+        "corporation_id": 1000045,
+        "corporation_name": "Science and Trade Institute",
+        "ship_type_id": 670,
+        "ship_name": "Capsule"
+      },
+      "officers": [
+        {
+          "character_id": 204180361,
+          "name": "Raythor Venthian",
+          "final_blow": true,
+          "damage_done": 416,
+          "ship_type_id": 85087,
+          "ship_name": "Tholos"
+        }
+      ]
+    },
+    {
+      "killmail_id": 140879738,
+      "time": "2027-01-01T15:50:17Z",
+      "system_id": 31000942,
+      "system_name": "J134102",
+      "total_value": 12488697.44,
+      "points": 1,
+      "victim": {
+        "character_id": 2124884470,
+        "name": "Alekkc",
+        "corporation_id": 1000045,
+        "corporation_name": "Science and Trade Institute",
+        "ship_type_id": 605,
+        "ship_name": "Heron"
+      },
+      "officers": [
+        {
+          "character_id": 204180361,
+          "name": "Raythor Venthian",
+          "final_blow": true,
+          "damage_done": 939,
+          "ship_type_id": 85087,
+          "ship_name": "Tholos"
+        }
+      ]
+    },
+    {
+      "killmail_id": 140879557,
+      "time": "2027-01-01T15:40:11Z",
+      "system_id": 31000942,
+      "system_name": "J134102",
+      "total_value": 10000.0,
+      "points": 1,
+      "victim": {
+        "character_id": 1762089944,
+        "name": "LordChakal",
+        "corporation_id": 98777018,
+        "corporation_name": "Cannibal Crazy Capybaras",
+        "ship_type_id": 670,
+        "ship_name": "Capsule"
+      },
+      "officers": [
+        {
+          "character_id": 204180361,
+          "name": "Raythor Venthian",
+          "final_blow": true,
+          "damage_done": 432,
+          "ship_type_id": 85087,
+          "ship_name": "Tholos"
+        }
+      ]
+    },
+    {
+      "killmail_id": 140879538,
+      "time": "2027-01-01T15:39:10Z",
+      "system_id": 31000942,
+      "system_name": "J134102",
+      "total_value": 2365058.09,
+      "points": 1,
+      "victim": {
+        "character_id": 1762089944,
+        "name": "LordChakal",
+        "corporation_id": 98777018,
+        "corporation_name": "Cannibal Crazy Capybaras",
+        "ship_type_id": 32880,
+        "ship_name": "Venture"
+      },
+      "officers": [
+        {
+          "character_id": 204180361,
+          "name": "Raythor Venthian",
+          "final_blow": true,
+          "damage_done": 645,
+          "ship_type_id": 85087,
+          "ship_name": "Tholos"
+        }
+      ]
+    },
     {
       "killmail_id": 140838577,
       "time": "2026-12-30T05:52:39Z",
@@ -1216,82 +1538,6 @@
           "name": "Muh Mabebu",
           "final_blow": true,
           "damage_done": 2027,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140752005,
-      "time": "2026-12-25T23:15:18Z",
-      "system_id": 31000836,
-      "system_name": "J133049",
-      "total_value": 101161198.04,
-      "points": 3,
-      "victim": {
-        "character_id": 2124812614,
-        "name": "DukeCityNinja",
-        "corporation_id": 98778050,
-        "corporation_name": "The Unspoken Ones",
-        "ship_type_id": 3756,
-        "ship_name": "Gnosis"
-      },
-      "officers": [
-        {
-          "character_id": 2116627622,
-          "name": "Phyve Solette",
-          "final_blow": true,
-          "damage_done": 5795,
-          "ship_type_id": 24700,
-          "ship_name": "Myrmidon"
-        },
-        {
-          "character_id": 2120163218,
-          "name": "BLiTzD86",
-          "final_blow": false,
-          "damage_done": 6359,
-          "ship_type_id": 85086,
-          "ship_name": "Cenotaph"
-        },
-        {
-          "character_id": 96847792,
-          "name": "Vinnegar Douche",
-          "final_blow": false,
-          "damage_done": 2089,
-          "ship_type_id": 44993,
-          "ship_name": "Pacifier"
-        }
-      ]
-    },
-    {
-      "killmail_id": 140752003,
-      "time": "2026-12-25T23:15:00Z",
-      "system_id": 31000836,
-      "system_name": "J133049",
-      "total_value": 100679747.77,
-      "points": 8,
-      "victim": {
-        "character_id": 2124808599,
-        "name": "Rau1Duke",
-        "corporation_id": 98778050,
-        "corporation_name": "The Unspoken Ones",
-        "ship_type_id": 3756,
-        "ship_name": "Gnosis"
-      },
-      "officers": [
-        {
-          "character_id": 2120163218,
-          "name": "BLiTzD86",
-          "final_blow": true,
-          "damage_done": 12191,
-          "ship_type_id": 85086,
-          "ship_name": "Cenotaph"
-        },
-        {
-          "character_id": 96847792,
-          "name": "Vinnegar Douche",
-          "final_blow": false,
-          "damage_done": 2195,
           "ship_type_id": 44993,
           "ship_name": "Pacifier"
         }
